@@ -1,0 +1,3205 @@
+{
+  "release": "0.3.16",
+  "provider": "ElevenLabs",
+  "generatedOn": "2026-12-05",
+  "generationPlan": "Active paid Creator subscription",
+  "terms": [
+    "https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform",
+    "https://elevenlabs.io/creative-terms"
+  ],
+  "editing": "Mono AAC edits with level matching, equalization, and short fades. Timing and scene mixing are handled by the game.",
+  "recordings": [
+    {
+      "file": "sfx/bell.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "One small old cast-bronze bell struck at moderate force, round mellow body with natural low resonance, gentle fade. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 1.301,
+      "sourceSha256": "488754c30255aec0ba86366c8dfae369c101a662451aeb41ae68a74e59cbfdf8",
+      "releaseSha256": "f71b3ef0accc84986ed1922e650f77d2e32401f3c0c0b810e2a3dcaf63d36c8e",
+      "requestedDurationSeconds": 2,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/blade-critical.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "A fast sword swish followed within one tenth of a second by one emphatic strike on a worn padded leather practice target, crisp flash, solid low impact, a short dry metallic glint and quick decay. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.221,
+      "sourceSha256": "b1f62a532e65aa05f1d864403abeaae0d43fe009be3d0a4b126e9ba8da2ff929",
+      "releaseSha256": "be3acd11b1b011af3bc64ce0d4c1d50271de994a9b8f329f51c73db3aa5c15dd",
+      "requestedDurationSeconds": 0.65,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/blade-hit.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "A fast sword swish followed within one tenth of a second by one sharp strike on a worn padded leather practice target, leathery click, compact low thump, very brief dull metal texture. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.261,
+      "sourceSha256": "13599a86aa3e6e416b277761307523447148b07e8bad5cefe067d923f25b5f86",
+      "releaseSha256": "0a13d7326b0519d64c7c27fa638cd8c8754272b6557098c97fd3795c691b1dec",
+      "requestedDurationSeconds": 0.6,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/blade-swing.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "A single short sword moving through air, light leather grip and soft fast edge swish, close and restrained. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.421,
+      "sourceSha256": "3fbc9ecf4ebaf762946d1179c064fb68f44ea277f289c9c0a4de4673120483df",
+      "releaseSha256": "4d62294695a19e1d69bfb71af3f1791787eb1e59d2e056c41d406621ab257a87",
+      "requestedDurationSeconds": 0.5,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/build.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "Two planks settle into place with a rounded wooden clunk and a very short creak, one hand-built construction finish. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.401,
+      "sourceSha256": "23531bd95b8690670348a0d8d0d8ab40d5256d8437d0ca05b737ec14fd361e26",
+      "releaseSha256": "8821d1ec77c0a8c27ec87ba25dee8d0927d651e9ebaa8d94f6636770a89253ec",
+      "requestedDurationSeconds": 0.7,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/charm.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "One subtle warm magical shimmer and soft air ripple, rounded glass overtones, unhurried and intimate. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.651,
+      "sourceSha256": "5fe327fbfd52b6dea87f966d2b123b97120642da937dcf17dbe76d7c64984ae9",
+      "releaseSha256": "3d3233e72d10258504144aad1403e432784a2268dbbe7e39e292dc04a85d34ff",
+      "requestedDurationSeconds": 0.7,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/craft.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "One close medieval handcraft completion, a short hemp pull followed by two muted wooden tool taps. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.331,
+      "sourceSha256": "daeabe7b1f814ed8de4ece9b9eb57bab3aa2cf73d4611cbe913e41f438e83c18",
+      "releaseSha256": "51834b7407c2b64958c257af30d625d008ea009fc92d1eca910f9c15d8c4e101",
+      "requestedDurationSeconds": 0.65,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/cure-wounds.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "A gentle healing transition, warm hollow glass breath blooms upward, two faint dew-like echoes and a soft close. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.831,
+      "sourceSha256": "fb45d6cf6f97a64aee34a4aeb775f0a860da8249178a6c3ba734d7449e0b5bb9",
+      "releaseSha256": "f9b589f44d5c022c1c400c21e00c420b4bc52c92689fe6aa04318c1e17f99789",
+      "requestedDurationSeconds": 0.9,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/dash.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "A foot plants to push off for a quick run, with a low shoe scrape and light leather movement. One brief preparation. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.281,
+      "sourceSha256": "8a0f92a2163e6a8ab4e87cabdbd77293176c11e8e98e4fbc242515dc10c8f53f",
+      "releaseSha256": "48e185522aed663d55aac732e3263bb59629fc4ca148bc8727195715135f6795",
+      "requestedDurationSeconds": 0.5,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/dice.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "One little wooden die makes three brisk irregular clicks and settles on worn felt, intimate subdued short cue. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.141,
+      "sourceSha256": "c9e68539b0b23f78612fd2f846b1ce47c637407b79cc2375e740189f587c7494",
+      "releaseSha256": "db64d116656e38d7856d1921322167839de0cf04515c0a6ac4c01982e8505aaf",
+      "requestedDurationSeconds": 0.55,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/disengage.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "One careful backward shift on rough soil with a quiet leather scabbard creak. One low cautious movement. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.381,
+      "sourceSha256": "a9ed42b24dd65308f3457bc1333b33116115603800aff6aa61ae6a710ff9365b",
+      "releaseSha256": "823baadae09a2ef1b3c67b4a6bd01407e59dfec421af59e6e02f4c29dd55810e",
+      "requestedDurationSeconds": 0.55,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/dodge.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "One quick shift of weight, a sharp soft cloak swish and a single padded boot skidding half a step. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.161,
+      "sourceSha256": "a5a84847793f7b130ad7d8794b580a52dcba303492bb834d69230e8c73efe8e9",
+      "releaseSha256": "03bfa4e4127c73475620ba642aa2d7efdebfb89dcba64e1acd993af68ccc8a01",
+      "requestedDurationSeconds": 0.5,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/encounter-ready.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "A solitary low brass and leather tension accent, quiet and dark, very brief rising breath to mark attention. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.651,
+      "sourceSha256": "42af6e88661a0ea893c761f287ef46fe1cc9b99f6ad4f1c0fe5f80abbb2313d7",
+      "releaseSha256": "82487c3dd0504dae65194c3d2681ba8226e4d60d7f7457d3166fb69590a923df",
+      "requestedDurationSeconds": 0.65,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/escape-free.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "Tension on a thick coat releases in one quick fabric pull, followed by a quiet boot scrape on packed dirt, no human voice. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.381,
+      "sourceSha256": "12e148b27ad835ace047c7d2619a72a093c01871142cc7f64a782b4003739cd8",
+      "releaseSha256": "48c6fc53a63a2d1358f77522a3882f180576bf51cfde1814ac31ed26aff65597",
+      "requestedDurationSeconds": 0.55,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/escape-held.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "One short resisted shuffle of heavy linen against leather, a low tight tug, then a stop, no human voice. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.421,
+      "sourceSha256": "d777d1b8f38f7c1e221b95a1f647c133bdb0eb7acad098e08a55c838699baa4b",
+      "releaseSha256": "28b3e7904bbd6ecb7cb272e10fdfd7bccbceda6c67fd4766d92a07c39e9ac255",
+      "requestedDurationSeconds": 0.5,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/grapple-hold.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "Two padded sleeves bunch together with a single close low catch, subtle leather tension then brief cloth settling, no human voice. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.361,
+      "sourceSha256": "3d3e0c094eab1468fdb430ee18144c69fa0d2a623762369ea6ec327e4e016d97",
+      "releaseSha256": "608a30c08e468e8a0f7496d1887b66b01f863bbef2b7729a669d5eb9b473524c",
+      "requestedDurationSeconds": 0.55,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/grapple-slip.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "Two cloth sleeves brush and slip free, a quick soft diagonal fabric scuff with a small leather creak, no human voice. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.461,
+      "sourceSha256": "e656b68467a850b0b288e2736a658438281d1992013d93c0e89881c5f5448a41",
+      "releaseSha256": "1931fbe93d483e2e42a77b8aa8589d2a08c90b7259578f354dd7a230c40fe863",
+      "requestedDurationSeconds": 0.5,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/guiding-bolt-hit.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "One radiant projectile launches with a quick shivery air sweep, makes one precise glass and felt impact a third of a second later, and leaves a low ringing glint. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.771,
+      "sourceSha256": "0e30e2a594b53c8b2e007f5e42909ea9b1deb83d54a639ea88236dcb52be94a8",
+      "releaseSha256": "80c639484eac5548a85fbafcd9e6e56fbf037397742ed86ab0c60553a9da6628",
+      "requestedDurationSeconds": 0.85,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/guiding-bolt-miss.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "A bright magical projectile rushes past, glassy shimmering fizz with a narrow air swish and a clean fade. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.491,
+      "sourceSha256": "a9e6ce5e618cd0353a455b0778b786b5a8856acc5713fc4abb3584ca0f890f3e",
+      "releaseSha256": "33d52a3dd1d006e19cfbb56ae0570f4ecc0b82c0ef62df3191a387c2846c41be",
+      "requestedDurationSeconds": 0.75,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/opponent-down.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "A weighty padded figure settles to the earth with a very brief low thud followed by a short soft equipment rattle, one close action. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.301,
+      "sourceSha256": "cb06f65606b48b3dbe33860b104fbbdb239c68b0f2d98e0db39a8c7be4bfdc05",
+      "releaseSha256": "ef80898a8d52804f2daf5275cc827f0fa964dcd3f0d242e91f4ae6f0c6146234",
+      "requestedDurationSeconds": 0.75,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/pickpocket.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "A deft single fingertip tug of a loose linen pocket seam, a short hidden leather and cloth rustle, no footsteps or voice. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.241,
+      "sourceSha256": "a8cd1e740d562dfe8fc03e0f87cd29524d50604b4031ce11efcade33653f2863",
+      "releaseSha256": "e6bb0df5b889ae9705d34dcd9ff1ebc693daaa7e9cf273740aff5f89df0174dc",
+      "requestedDurationSeconds": 0.55,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/pickup-reed.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "A hand gathers a small bundle of fresh reeds and herbs, one quick fibrous leaf rustle and soft stem snap. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.471,
+      "sourceSha256": "5dada83ab498bfec20014b76df7a555b443e95fd7004b6f804688668fec62484",
+      "releaseSha256": "d639f1fd41d81458277076919f4bbc740947911fcc5edfe17828f8d8cb9b31bd",
+      "requestedDurationSeconds": 0.5,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/pickup-stone.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "A couple of thumb-sized pebbles slide together into a hand, a dry mineral tap followed by soft grit. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.131,
+      "sourceSha256": "ca4ad20e4e2cc742e92a30e3927487af8ac50c068901978a5fdc62c1a1b4fe0b",
+      "releaseSha256": "b35d786fb3c7087c614aab897047e0f34c2013d71c20f6b38f59a31e16d04f06",
+      "requestedDurationSeconds": 0.5,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/pickup-wood.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "One small piece of dry rough timber lifted from a few twigs, creak, a tiny dry knock and quiet settling. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.421,
+      "sourceSha256": "ca8a5d127d2f3bb6d76b3812e4d70f1530b031134ae941296a5ca3d2854f4330",
+      "releaseSha256": "9b423404316a5871c0dc7ef3216b66350853f365f1d3140ab949814e182b18fd",
+      "requestedDurationSeconds": 0.5,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/place.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "A small rough wooden stake is set into soft earth with one dull bump and brief dirt brush. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.261,
+      "sourceSha256": "37d5a007a1f4e359e65eecb77c69ac9affcfa66ac86eca01e4300da14e86625a",
+      "releaseSha256": "84944ef9c0ac2a0af7a346036df13e03656793b1aa02053780300f68aa5634cd",
+      "requestedDurationSeconds": 0.5,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/rest.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "A calm quiet cloth settle followed by a brief warm firelike breath with two little low sparks. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.501,
+      "sourceSha256": "edd40e4f2cfdd34439321a9d63738844f28f7946d28aa37994beb2cd2670bbc8",
+      "releaseSha256": "f3adfc80c3bad67ae033237292a70c2c9c8f8bae6137c0faf35bf4ac97a11d47",
+      "requestedDurationSeconds": 0.85,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/roll.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "A single quick shoulder roll across soft dirt, one short clothing wash followed by a light shoe scuff. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.491,
+      "sourceSha256": "439c145a5153e2c17ec29ec45d87310bb05f55366e537d0788c2d5dc3b0bbf11",
+      "releaseSha256": "4d6cd04daa310eade9806762ee2efbe74777ada9fa15206c15f1bbfb7291ee46",
+      "requestedDurationSeconds": 0.5,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/sacred-flame-hit.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "A small magical ember coalesces in warm air and makes a single brief soft flame pop and low puff a quarter second later. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.381,
+      "sourceSha256": "92fe3a4fed92bb2f1c0205046e42cc716b2135fb4d76d7aaacc801122392708a",
+      "releaseSha256": "1b6d6cca5c02f16de054fca64b521b37d604cc431bdbe5ba819b56a37b9d508f",
+      "requestedDurationSeconds": 0.75,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/sacred-flame-miss.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "A small magical ember coalesces and passes in a smooth breath of warm air, with a faint crackle at the end. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.591,
+      "sourceSha256": "7d52499f11b5ef87e9231a9213ee16139caac32801766a5047913217c34e76ab",
+      "releaseSha256": "e0f3e7df719e4b99a3393d71f5e5627b6ea3b5c9398c537685219d6bbec98be9",
+      "requestedDurationSeconds": 0.65,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/stand.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "A glove pushes gently against the ground as a figure stands, coarse cloth unfolds, and one boot settles. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.551,
+      "sourceSha256": "22cd51822255b904576d70f3ce6c73779b57bd2d87c9ce6d1ec2d830c5048af3",
+      "releaseSha256": "7d1c52acce0ff2959127f4c2e369b2e1c491af210c493bfd8f2dc1de3d28d6ab",
+      "requestedDurationSeconds": 0.6,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/step-earth.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "One leather boot landing on dry packed trail, low earthy pat and a small soft grain scrape. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.431,
+      "sourceSha256": "ed92cb51d07a3d733a894aff22648b77d207a8a909d0e5d0e15f6662fb6e28f3",
+      "releaseSha256": "0dc9bb53764a056f357027881f7ad6b117e8fd0cf4e7f96d5395c979999c0ee4",
+      "requestedDurationSeconds": 0.5,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/step-grass.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "One soft leather boot step onto low grass, a tiny dull weight underneath a short dry leaf brush. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.331,
+      "sourceSha256": "f9139189148afb4367278fdf4b5f2d9e6ac2f5f716ed339836ee6301d431e93a",
+      "releaseSha256": "7deaf012c0c86fd74a24d27f80fbed44f84c2b9b5a725de69b0b00dc6a033474",
+      "requestedDurationSeconds": 0.5,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/step-stone.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "One leather bootstep on rough flat stone, compact dull sole catch with just a little grit. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.151,
+      "sourceSha256": "df7d05738ed5cee636586380b133cc1c2194e0eb35e89f9f2549ae6cf2bbd5aa",
+      "releaseSha256": "3c14b81f71fd6939cfaf14c4d72b87ea2f571d31f1a4fb94a2d7b94b1f728348",
+      "requestedDurationSeconds": 0.5,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/step-wood.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "One leather bootstep on an outdoor worn oak plank, low close hollow tap and one faint creak. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.231,
+      "sourceSha256": "555a4a132ef59dae9464864cfb0da106810b74cf8b55a0b70fa4f443276c266e",
+      "releaseSha256": "001f864199b4c8270988073f1d768d27dcd84bd9dbc9bd73955107eeec371445",
+      "requestedDurationSeconds": 0.5,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/store.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "A wrapped small object settles inside a shallow oak storage box, quiet fabric, low wooden click, very dry. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.191,
+      "sourceSha256": "12c8fd1f68be495bd6515b555516eb839a6dcc92086a4830783d1fc245e5f730",
+      "releaseSha256": "3be4eb47ce7b7a2a2fba0240a2e769e5235e5fb04413cacf4b45790db1b83118",
+      "requestedDurationSeconds": 0.5,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "sfx/ui.m4a",
+      "kind": "effect",
+      "model": "eleven_text_to_sound_v2",
+      "prompt": "One very quiet close wooden catch and short parchment touch for opening a small inventory, short dry neutral tap. Isolated close-recorded game Foley, dry natural recording, quiet clean tail, no narration, music, room wash, or background sounds.",
+      "durationSeconds": 0.191,
+      "sourceSha256": "ba868d905b823784f8e5c944b2a1178b4029af4693c722507d3ba608672ccddf",
+      "releaseSha256": "17b44ff5d66552e004ea8eb84538e5964eca261ef8df1f1fea8135d1fd5e98a5",
+      "requestedDurationSeconds": 0.5,
+      "promptInfluence": 0.46
+    },
+    {
+      "file": "voices/mara-after.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "That’s the bell. I can send word to the carters. Three wagons of grain, and room for the miller’s boy.",
+      "durationSeconds": 6.751,
+      "sourceSha256": "d4a65641559aff0c4bbc9454efd032805eab2b5345c5ee583fd785eecc52fa3b",
+      "releaseSha256": "63d6341c41314db33d834ecd6d998ed1649482598a7e16e263419983aeb94b6c",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-apology-accepted.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I accept it. If you want me to trust you again, start by keeping the promises you make here.",
+      "durationSeconds": 5.791,
+      "sourceSha256": "89c96c61d811c88c1e95822b6c8f7eee513fa3d26cd452ddf1238560ebdbc139",
+      "releaseSha256": "7bf6710624f568df738799018e9d3ce19a41d602a9213836115e05a1db88eea1",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-assault-witnessed.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I saw what you did to Torren. If you want to speak, put both hands where I can see them.",
+      "durationSeconds": 4.351,
+      "sourceSha256": "38b0a3808e04701654cace3886cc62c7f66cf5d0a4fb032a39b4b4ba1568fc77",
+      "releaseSha256": "53daac0c4b131be8e93ee9d0bfa7e37b0580bf4e76e71f1f2b02c6930e1d0b37",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-backstory.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "My mother kept winter rations by making a notch for every bowl. In a lean year she made one more notch than we had bowls. I asked whose it was. She told me someone would knock. Someone always did.",
+      "durationSeconds": 11.561,
+      "sourceSha256": "cf2a791ab458ed3443529a80edc2cbd94f1e742891f242dadf336b1451e37662",
+      "releaseSha256": "85ef882b2ac4b83d34577ed1849f8e8a01be5ed692660f3860729d803d9175d9",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-charm-active.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Come sit, friend. There’s time to hear you.",
+      "durationSeconds": 1.891,
+      "sourceSha256": "57f90326f7da049764b71708fd32a688c77a6050edc54c57364f9d7a0a85a9e8",
+      "releaseSha256": "a3591d56b8f182efabc4da910fbd51c9b59a74c573b055b611cc7b26f7d3da42",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-charm-applied.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Of course, friend. Let me hear what you need.",
+      "durationSeconds": 2.211,
+      "sourceSha256": "e502de56fc6b76312eab9676e447bfdb1ef833816ae44120cfa10254b6d87620",
+      "releaseSha256": "57dd4a679082d6aa2816ef52b45869b16d3bb81fd6c201f30e25870a549f5c44",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-charm-remembered.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I remember agreeing to hear you out. I also remember the spell. Those are two different things.",
+      "durationSeconds": 5.061,
+      "sourceSha256": "4c0b824dbeb016aef21633cc002893a07fd7217f4038192dbaede521b1b808c4",
+      "releaseSha256": "1ef3e0de3fc40ed69bfae22ec4d6061e58182f847d929623607b8dcd764cf953",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-charm-resisted.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Take a step back. Ask me again in your own voice.",
+      "durationSeconds": 3.231,
+      "sourceSha256": "81f11223bb15003cd7b3e437cf1998e20865b3be4a8936fbfc5e8e787a036c3c",
+      "releaseSha256": "2e2148ee15cf0f2eb57f0b467a6a469f5a2cf842f9cde9381806ed4578ce734e",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-check-failure.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Let me know when it’s safe to send the carts.",
+      "durationSeconds": 2.101,
+      "sourceSha256": "705ab32bc1022040fae03b82515c3fdbdc3c6cb4c52a47bbbe84d7e1c6c539d2",
+      "releaseSha256": "1b48c20c73e4fd077ed0afe8058589c0c8e2a7655210d3638d193a92e9bfec56",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-check-success.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The miller’s boy is meant to cross with them. If you ring the bell, he’ll know the road is safe.",
+      "durationSeconds": 4.821,
+      "sourceSha256": "32147f7d2e98523cfcfa5a5c4fb1f146e04dc670136a970f03556bf502e1b4ff",
+      "releaseSha256": "d774e58fc77973d46d10bd29e0e485406f2423ad579e49cb07db729d8fad6400",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-claim-exposed.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I spoke to the miller. He’s put aside flour for the stranded drivers, and he pledged none of it against spoiled grain. Keep his name out of the next promise you make me.",
+      "durationSeconds": 10.461,
+      "sourceSha256": "dc813554fafea1172d2bd487d0164a7b884be797de189a1c1f2bc4cebe6e902d",
+      "releaseSha256": "386c8271f2483a6fceb36898a7a7ce31461035502ae54382533dd864a76eeb82",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-company-shared.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "When I count what’s left, I come home thinking there’s never enough. There’s enough for tonight.",
+      "durationSeconds": 5.051,
+      "sourceSha256": "f1f38cc80465b6f8943facf0461ecd7ae4a8c0fb166b78552b2e82571833140f",
+      "releaseSha256": "1988f242859228ad5db8a1f4440b9880c7e79aa5e096c56ec1ee450c06b2f45b",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-deception-failed.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The miller is already carrying two families on credit. He wouldn’t put their flour behind a promise he didn’t make.",
+      "durationSeconds": 6.171,
+      "sourceSha256": "dcba168b6c700e8c84775d2f3bb994bd730550b2494816f4713ef44b7ad0f752",
+      "releaseSha256": "a9cf92c1943117a67d9a8aa93ff6a6473a9dbd6bd5bb070cd422c4eb4567b501",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-deception-succeeded.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "That gives the drivers something to stand on if we lose a sack. I’ll make a note and speak to the miller myself afterward.",
+      "durationSeconds": 6.931,
+      "sourceSha256": "d17c4cedc7ed6f365f497ec01dfe033cec22d732925c4a5b901b64f4bdb3d04b",
+      "releaseSha256": "a053024b3dae9905df4a3a9c7d71763dc94eda42497cf2b7e2aa4cbfd60d1e1f",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-face-sentinel.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The deck held. The carters are waiting for the bell, but that guard is still on the road.",
+      "durationSeconds": 4.411,
+      "sourceSha256": "b9c092ccf0e4b3e5ad3c9d71a3545567a68697da60248893df03c7192681bd40",
+      "releaseSha256": "d47f01c8a1fcf037427eeaa6a302cc73a0ed602c85287dcd40dd016165840854",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-flirt-declined.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "You’ve cheered me up by asking. I’m going to say no, but you’ll still find a warm meal at my table with the others.",
+      "durationSeconds": 6.101,
+      "sourceSha256": "6c01d3d3e3ded5d3bdbba591c90dc59b3890e7c946e866059a2f37514ccc5618",
+      "releaseSha256": "64094a874b8869a4e845946a8fe164cee45367ce5f949e452ed927b473592adb",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-flirt-warm.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I’d like that. I close the ledger by the ferryman’s cottage most evenings. Come sit with me there if you still fancy supper.",
+      "durationSeconds": 6.751,
+      "sourceSha256": "7625aa1e2a0f6fdcf126af1d41f5820dd3e36adb90484e4c1e48c01e6c542d8b",
+      "releaseSha256": "3e6d3d02a525fa9cac89dd2f02882e57b6c0ecabb1afa09b1d47cd32313abe19",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-history.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Each cart belongs to a different household. I keep one ledger so the village knows which barns still have enough to share.",
+      "durationSeconds": 6.471,
+      "sourceSha256": "4dc9a68c7ceddef787ff2961df0ea4874958f24d14a3e12c44862e47e2fef757",
+      "releaseSha256": "ad61a7cf8b0a53e470876b138a9c40daa76b1d573a13c680533ff504d3869f2d",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-hostile.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Stand where the light falls. Tell me plainly what you want.",
+      "durationSeconds": 3.309,
+      "sourceSha256": "1a342913d8fcfbb61a4e1befd40e87f4e0805d07516e9d50ad4c9d1ac8374c31",
+      "releaseSha256": "4863e3fb01bc287dc939ab27fb037e3652e5e39c9f2ecdbd2c3b9d0311806297",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-intro.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Three grain carts on my ledger. All three stranded. Torren knows what the river left us for a new span.",
+      "durationSeconds": 6.691,
+      "sourceSha256": "34fbd6c5d4e1328bbba9ffbcf823a68127a6987cb46829f61e6189959a906351",
+      "releaseSha256": "689a2d50dd039a948a12d1cada55d7786939b5b39c3d4c40ce50ac1a4ecdd700",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-persuasion-failed.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The light cart still has a driver. I’ll wait for the bell before I ask anyone to take that chance.",
+      "durationSeconds": 5.331,
+      "sourceSha256": "07eed14522ec28dc0c9ae16e8b9d73006d23d2a6e7296cc465b3939f42a9b13a",
+      "releaseSha256": "245a4ba2e20b5d8f82a0e90c5441d3c0ecd92d366606281443e6f096784a4885",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-persuasion-succeeded.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I can do that. Oats first, flour last. I’ll put the miller’s boy by the bell where he can see the whole span.",
+      "durationSeconds": 6.691,
+      "sourceSha256": "dfc429ae41cc86d3c73c3ddbc4560b619632ff0d2ae70a20e8009b4b46741272",
+      "releaseSha256": "0a8811dc7cc406abe8d548670f87f427ec473c715eb975430b49fa8dacee1f24",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-property-returned.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I was wondering where the first page would blow next. Thank you.",
+      "durationSeconds": 3.141,
+      "sourceSha256": "dde7a6f4db19513bbcf60a1827906cb4bc00d8fe4cdd2d5da4bdedb98b7019ce",
+      "releaseSha256": "d3c0c2ff23164314c291a49ff8bbf3ee6b8eb640ded21bfcc43e7a9e1fa50999",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-ring-bell.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I can see the rope on the far belfry. Ring it and the carters will know it’s safe.",
+      "durationSeconds": 4.281,
+      "sourceSha256": "8fb9b7e88bcbd4b2946d56d79da22568dacacf01d8d1a046c40276f8cf697bd6",
+      "releaseSha256": "f7fbe04c3c01d75567ce04d5537896d9cf5a21c5e04a866dfd099eff576e6986",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/mara-theft-caught.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "That clasp is older than you. Leave it where it belongs.",
+      "durationSeconds": 2.731,
+      "sourceSha256": "b5f335833441044cb5a624453e4e34b0e99b45a13d9919630941b6dd14f4e25d",
+      "releaseSha256": "2343e1a04b03d683fcedf2effe6f41e997cdd4c4d3b7c2c41ed4caefd240342f",
+      "voice": "Lily",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/sentinel-initiative.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Hold there. No cart crosses until the flood bell.",
+      "durationSeconds": 3.691,
+      "sourceSha256": "0773fb6911fe3bf5aeb7af8aba15a8230473e1b50329db565532d776ce3e7571",
+      "releaseSha256": "c6efc875360d4bc9912bed9f007e54c3ec608021af75ceeb6a8b7839066e37ad",
+      "voice": "Daniel",
+      "voiceSettings": {
+        "stability": 0.65,
+        "speed": 0.93,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "additionalEdit": "A gentle pitch drop for the sentinel’s voice"
+    },
+    {
+      "file": "voices/torren-after.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Hear that? The grain carts can cross before sundown.",
+      "durationSeconds": 2.881,
+      "sourceSha256": "4ae20215c13703763cd6d84269c8b60a287a1683d505e55d7c4abfc69cef7eac",
+      "releaseSha256": "83d6d3013c2e74cd295d22497a2913bc363b6951a1744c97132a53567f35ac25",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-apology-accepted.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I’ll hear you out. It’ll take more than these words to make the next crossing easy between us.",
+      "durationSeconds": 5.191,
+      "sourceSha256": "74db8da5d72fcdc36a25d01016e229ed66cd05d507cf4431d4675c4016320d48",
+      "releaseSha256": "84098e127dadf35e4826bf65af0e31a881186ebdefb50e1709629919c25cf5b1",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-assault-witnessed.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I saw how you went for Mara. We can talk from here.",
+      "durationSeconds": 3.151,
+      "sourceSha256": "e495e0eadd9205bd975234410bf45c6a905e866f88491a3bc3912a8bf87e3e95",
+      "releaseSha256": "96a9f04476780b939e742a57f02a94ed287e2b3bb1f6ab190cc671aaafedf76d",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-backstory.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "My brother used to knock three times on the hull before he pushed off. After the flood I found the boat in a willow, still tied to half a post. I fitted new ribs. I still knock three times.",
+      "durationSeconds": 11.761,
+      "sourceSha256": "9af15f2fc60901d682ba39a0cdaeaa480925b2cd9d3df2884095571cbea20c95",
+      "releaseSha256": "9b20446b72a6be4073e0da13ca1dd8f32f63ea797408a97a9223d66751aa20c7",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-braid-rope.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "My bench is by the house. Twist those rushes tight.",
+      "durationSeconds": 2.881,
+      "sourceSha256": "4dab15d78cd4437b3f4f8fdfabe31c923aeddc5b77d8d5bfe1a48b13ae557679",
+      "releaseSha256": "35fc7aa5800bb1c182a2ba66bfbc75fe3461c82859a16485995eb9f096cc1d44",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-charm-active.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "For a friend, I have a moment. What is it?",
+      "durationSeconds": 2.231,
+      "sourceSha256": "9542c0c37cd1ec8a1c38e51b6fc2fd98a230821a5ba8b4d8b4270b3c0092c501",
+      "releaseSha256": "dfa92eebf73eb143bffd2f731b7fd5e95ec954e07a44bacbf9a7ab37389c3ef1",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-charm-applied.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "All right, friend. What did you need?",
+      "durationSeconds": 2.281,
+      "sourceSha256": "3f3d968fad39b27edb00cea939ae1223aac4dbcaffb4c191e2743b90debac69b",
+      "releaseSha256": "9b34f64304b44daa4f80b5339c61e72d2ec78e323f765216c833b67502e1c933",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-charm-remembered.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I thought I’d known you for years. Then I heard myself saying it. Ask me in your own voice this time.",
+      "durationSeconds": 6.321,
+      "sourceSha256": "6961b88fae2961c466200a1c45030a6c7b90c3d0e8febe5ccd85673273e2068a",
+      "releaseSha256": "a154e21c8c5a1baea1c009061a93e2bafb601314a4ae35a80989f4158b8554b3",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-charm-resisted.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "You don’t get to tell me who I trust.",
+      "durationSeconds": 1.871,
+      "sourceSha256": "93fb0dfdcf02c77a91ba2f49974761507087c9be2a5ad9592a851ff3d22520bc",
+      "releaseSha256": "de2f9d914877798b8c547db19c82e560da0f58286ca7c91ab7903cc742756657",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-check-failure.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I know currents and ropes. You will have to judge that blade for yourself.",
+      "durationSeconds": 3.791,
+      "sourceSha256": "5f5f9342e0aad1845600611b01bfc3378185a1594e79ca54655c780b4da6f552",
+      "releaseSha256": "40a709bf72a318a3db4a7c21c63a6fbb8f2d75e04f4b268223a86421621344d9",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-check-success.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Give the sentinel a wide berth. If you have to leave the reach of its blade, disengage first. There is no shame in keeping your feet.",
+      "durationSeconds": 7.531,
+      "sourceSha256": "00baff0981c6ed3fd285ca18c27cf91a2235ca94cd9528a229f207335c100577",
+      "releaseSha256": "1c49bf9f56e4dfdb45f36fa2418c5e98cd060003d7ec5cdd1c5374be12519b49",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-claim-exposed.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I had the ferry rigged when Mara came down. She gave no such order. The next time you speak for her, bring her with you.",
+      "durationSeconds": 6.631,
+      "sourceSha256": "d77a4cd00639532a21d0144a50944dfabd080770d07d110e64e55be746d45f30",
+      "releaseSha256": "9a987cbbdca67c3cc4cc8dc0bd4907eb14786fb9736fcecffb0c7e817f4e08d7",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-company-shared.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "My brother used to insist the river was loudest after sunset. I think he liked having an excuse to sit here longer.",
+      "durationSeconds": 6.221,
+      "sourceSha256": "00f239a388febef8b6fc14f7a07c7616abac4afcf77adee04d6e2972d1b6a452",
+      "releaseSha256": "f7db741bedfbdc8f5a33301e3e60ec28bb7dc99db90b5ed659dc180acd7a8fd6",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-deception-failed.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Mara never sends word without her mark. Next time you want my help, tell me what you actually saw.",
+      "durationSeconds": 6.021,
+      "sourceSha256": "452e6056ed3e1e15bc76dd3faa5c85c22b64e1402b535f0b4731c0cdc2af4431",
+      "releaseSha256": "f5e38a4d6280e114a7200590370ce35e2e8559bd3b95dae57e06f5687d8e2c09",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-deception-succeeded.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "If Mara said it, I’ll start rigging. I want the sacks and the ponies here before the moon comes up.",
+      "durationSeconds": 5.221,
+      "sourceSha256": "1c2200a2501e56245e010c51bbc605906bad6a6afabc81c36c1ddc85dbb5b57c",
+      "releaseSha256": "143068a4748ad5e17508d739f670f5646bb0e83b4a088c07d51c36f88275587d",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-face-sentinel.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Watch your footing near the sentinel. Move in, strike, and keep enough movement to choose your ground.",
+      "durationSeconds": 5.231,
+      "sourceSha256": "74fe48b731c19ef38f5b6a6ee338849af615d72181ff75c56fc6ba66a210d280",
+      "releaseSha256": "f0a42aba565ef3e0ae9da153bbdf5b2da7ee5559ed1fc3d4a8103c738345fa2a",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-find-rushes.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Cut the rushes south of my boat. The flood spared a good stand.",
+      "durationSeconds": 3.961,
+      "sourceSha256": "67c3279ee3e576aba9844a51867d221fbead24657ae98098d959ed5b3cacc691",
+      "releaseSha256": "c697bd177474d1a99afd7496c60b1ba131c6bdffba3e2f244405d3134040e519",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-flirt-declined.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "That’s kind of you. I’m happy to share the crossing with you. I’d rather keep it there.",
+      "durationSeconds": 4.741,
+      "sourceSha256": "95cd75c2dbf9fe775ff6ac616b5e1d5b7b519ae20bd7e7ea614843c6c58bd867",
+      "releaseSha256": "fbc311d1abc66a7a2bb7e89b9739d229df4caa23a636d82c10811ed575d73d85",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-flirt-warm.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Cider sounds lovely. I’ll be down by the landing at dusk. If you still fancy a cup, come sit with me.",
+      "durationSeconds": 6.131,
+      "sourceSha256": "d1106ee8f901697bedfb61a55a75624991c0ed96da8dac907eaf4e6c8d5919ca",
+      "releaseSha256": "68bcfee7bcce1463bafe5962c7a0d0796044939b4316aad7d5d8ca2ccf04e23f",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-history.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I learned this crossing when the ferry took a day’s wages to run. After the bridge went up, the boat stayed. Some seasons you need both.",
+      "durationSeconds": 8.381,
+      "sourceSha256": "c38ead80b08f7df712a589ac849846f2e33808a62b45304774ed456cc5cf6090",
+      "releaseSha256": "bf7fefeef1206f2307fe9dfcb26f59a045dd188a5c83f8bd1e1cb5c093b2b56f",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-hostile.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Stay on the bank where I can see your hands. If you have something to say to me, say it from there.",
+      "durationSeconds": 5.021,
+      "sourceSha256": "a0d46154d7581894187b8b6fc4b5296fe366fe50ed54c76c3f87db57c9435a61",
+      "releaseSha256": "2746298d187a7046f4e0c57d7490c09f40b3d671aa4a278a2e8f1ba932f8c093",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-intro.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "There’s sound timber on the track behind my house.",
+      "durationSeconds": 2.611,
+      "sourceSha256": "d18f7a360581c0fc6c320e48b7adea6d9b4cae9c2e4bc2dad6dd80191295354d",
+      "releaseSha256": "d6e51ce3431c9b2e0fd9d8ca5176016712639a5a5456ef8c3328bb9defd09461",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-persuasion-failed.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I won’t promise a dry crossing from this bank. Put a foot on every board and tell me what you hear.",
+      "durationSeconds": 5.571,
+      "sourceSha256": "0610145ac4035cea0ab77268e583c24f30a705fd75ed94504226fd345cadc11b",
+      "releaseSha256": "033dc283f5cbc5d9f90593515f84d240df9dee86e3e37c4d3b7bf4e58e25fbce",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-persuasion-succeeded.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Walk the inside rail. The river has eaten the mud under the outside posts. I’ll chalk the sound boards for the carters.",
+      "durationSeconds": 6.741,
+      "sourceSha256": "00fe2f4bf88c5973cf2492c1f5679e8e753c1c55fb21cad800a7c75ba78ee22b",
+      "releaseSha256": "9ceba80394687a56bc9dc1909670a6b76734d2251127badd7e1febfdc9a436f6",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-property-returned.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Thank you. Those are people, even when they look like scratches.",
+      "durationSeconds": 3.221,
+      "sourceSha256": "35849a55d186f8a0be8afed1819aff98f6fc1e0f4e447114935675be3ae79406",
+      "releaseSha256": "43a6b7e538b87ed96f6d33fc81e99f20d658bc8eb6f1b17bf538379f0998f4bd",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-repair-span.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Good rope. Lash the timbers to the posts on this bank.",
+      "durationSeconds": 3.091,
+      "sourceSha256": "2530478f7b5f7db6910b53c6b39c7ebad4e9685897177159ee04a6941a3198dd",
+      "releaseSha256": "a6a57f8d03489a3a975fc823f8cd896aeda58806336bfedaa4b5471c25650f40",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-ring-bell.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Give the bell a pull. They’re waiting for us upriver.",
+      "durationSeconds": 2.811,
+      "sourceSha256": "973b0ad5ea05da573190c6e02ed8175e1075a699617c3517ad52b259c1adc513",
+      "releaseSha256": "d2868d865b814a014a8c28378f6f51254e7946653c096fcf2e9b6875a2cf111d",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/torren-theft-caught.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "That’s how I keep people from paying twice. Hand off.",
+      "durationSeconds": 3.066,
+      "sourceSha256": "f3e5d31994a909edde1523d41e1cb13602b70904fb77264e326f60b96dafdbcd",
+      "releaseSha256": "476802cd889d613696371ce1cad076b55d2f7d1333b84dfd336180fbc4c0c805",
+      "voice": "George",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      }
+    },
+    {
+      "file": "voices/alder-hearing.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The manifest and the sacks agree. I’ll witness the Ledger-Brand myself. As for the grain, tell me who ought to hold the keys when you’ve gone.",
+      "voice": "Adam",
+      "speaker": "Prior Halden",
+      "voiceSettings": {
+        "stability": 0.6,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 8.9,
+      "sourceSha256": "38a95ccb15645d0638e1cda25b635abfbeb251a2d34ddf897463fd639a17c21a",
+      "releaseSha256": "4ac8fef35aac99830b7a3021bf259b10e0cbf781a70402daa7d81c9e2c853baa"
+    },
+    {
+      "file": "voices/alder-hearth-choice.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Give the barge crews town warrants to move the grain.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.926,
+      "sourceSha256": "db74df11720d5a592546843211fa56f5899f27c6bde7d43bd30fd32e2c944bdf",
+      "releaseSha256": "9f7ab1b818d5bae0594e355cd2bcd5e151b9c8c44ff66f19e31ac66a237cd3aa"
+    },
+    {
+      "file": "voices/alder-hearth.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The crews will take the barges south under town warrants. That feeds the outer villages first. Thorne will call it defiance. I’ll call it a full granary.",
+      "voice": "Adam",
+      "speaker": "Prior Halden",
+      "voiceSettings": {
+        "stability": 0.6,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 9.4,
+      "sourceSha256": "9e36bd652287a3898f4b4eca27ee33ffc438186b88a5880d70813abd2d867b3b",
+      "releaseSha256": "b84c263ab9e522e611934807e8ab2a1d373dbd0b626e406b69cf91c19bc39bd1"
+    },
+    {
+      "file": "voices/alder-mandate-choice.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Put the grain under inspected Marcher rationing.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.786,
+      "sourceSha256": "a27f56f2786d73ba07a2ddb6d752fbe7ff5663ec61496cf32c8e916530373bd4",
+      "releaseSha256": "ede20b18eebf8ba62a91b8e4d8f416a6087cba25989537d16e7a198cfc31db38"
+    },
+    {
+      "file": "voices/alder-mandate.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Prall will answer in daylight. A new officer takes the scales and a hospice sister checks every ration. The grain moves tonight. The levy stays.",
+      "voice": "Adam",
+      "speaker": "Prior Halden",
+      "voiceSettings": {
+        "stability": 0.6,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 10.5,
+      "sourceSha256": "6fa8ec7f9bcc8404969b8dca416ada228e59c4392fd58507ee5d7ec5ab92ec9d",
+      "releaseSha256": "946f6cfa9627efcfc215e061aeba242a9ecea9ab43c6bb892faa3c39d1fdc7bf"
+    },
+    {
+      "file": "voices/alder-ramp.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "There, the first cart’s down safe. Prall said the sacks never came off the barges. Let him explain that to the hands who just unloaded them.",
+      "voice": "Callum",
+      "speaker": "Sel Anrit",
+      "voiceSettings": {
+        "stability": 0.51,
+        "speed": 0.93,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 10.3,
+      "sourceSha256": "e668ee340af894abcb26ac56ca56d745f2a7e926036361ae74e1ab54b6ddb472",
+      "releaseSha256": "70a8c9bb2e902167eb98542dcf2bf7b9e484d38ed44d17272e5f908a0b2565da"
+    },
+    {
+      "file": "voices/alder-seep.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "That stone has taken the weight. The grate opens, and there’s bronze in the silt. Take the Bell-Key. If they ask who gave you leave, tell them it was the water.",
+      "voice": "Matilda",
+      "speaker": "Sister Edda Sorn",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 9.6,
+      "sourceSha256": "7d5ca12e0ad4e55998255825fb86e544fcf05453224604da2f5ff91d7409c888",
+      "releaseSha256": "e9b17e1cbaa7ae7ff324149afa1353ebc4dd63355793d8f9663f3f09d1da9b20"
+    },
+    {
+      "file": "voices/alder-wharf.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Look at the dates. Prall sold the dry grain before he marked the sacks spoiled. The hospice has been boiling empty pots. Take both manifests to the prior.",
+      "voice": "Callum",
+      "speaker": "Sel Anrit",
+      "voiceSettings": {
+        "stability": 0.51,
+        "speed": 0.93,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 11.9,
+      "sourceSha256": "8bd664918b61a43948f6634e938a6aa7cc1f669ae1e7cd3bb5ef62050b101fde",
+      "releaseSha256": "58ff1dfba0f040466b0d34494c74565bdc9270063d3ba8f5ba3a3015df5e2888"
+    },
+    {
+      "file": "voices/alder-witness-choice.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Give the guild and hospice joint oversight of the locks.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 3.1,
+      "sourceSha256": "c0a5395742a827f547ec2fed059b6bd48ae70e995f7731ecf9fccf7f0df39dac",
+      "releaseSha256": "d895c2daf35804d57388c50ac5fba316f8e0ab8df15402baaf4dc30cf4f68a87"
+    },
+    {
+      "file": "voices/alder-witness.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Two keys, one for the guild and one for the hospice. Every load gets weighed in public. If this makes honest clerks unpopular, I suppose we’ll have to feed them too.",
+      "voice": "Adam",
+      "speaker": "Prior Halden",
+      "voiceSettings": {
+        "stability": 0.6,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 10.7,
+      "sourceSha256": "5d78b7edb739772714914fc590acace21980360797d3addd57d0fe43d651ec9f",
+      "releaseSha256": "67606abdcd10685e4585f219d6c5f1ff2cef7f96ebc6f10a2f849fefadc4a799"
+    },
+    {
+      "file": "voices/aldric-flood-post.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Sir Aldric Fen. Flood watch, Year Thirty-Eight. Speak on our return: The waters fall, Sir Aldric. The bell is rung, the carts are sworn.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 9.5,
+      "sourceSha256": "1486d1fd5c0e9586b67caa0572e6ef164d827bdbb1a350c60ab6a62280098f3a",
+      "releaseSha256": "6cdaa3ca6c97045198b998432768c3107426615a6eb5771d38f116e6ed369cfe"
+    },
+    {
+      "file": "voices/aldric-refusal.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Those were our words, but I hear no witness in yours. The road stays closed.",
+      "voice": "Daniel",
+      "speaker": "Sir Aldric Fen",
+      "voiceSettings": {
+        "stability": 0.55,
+        "speed": 0.94,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 5.8,
+      "sourceSha256": "b8678cd50612feff78d372808ef1295594e8ce737c96fe4e473ca90ab639f690",
+      "releaseSha256": "1f763d7e5a24230075e5885d4838d42925de3523e1f22a3542f5a4bd6ea75688"
+    },
+    {
+      "file": "voices/aldric-release.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The river has had its due. The road is yours. Ring the bell, and let the carters hear it for themselves.",
+      "voice": "Daniel",
+      "speaker": "Sir Aldric Fen",
+      "voiceSettings": {
+        "stability": 0.55,
+        "speed": 0.94,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 7.6,
+      "sourceSha256": "3a240af0c0a6ddf8d1ad848d20ea17a3b75391168e2c722c96c51b04eef4bf1b",
+      "releaseSha256": "25069ec0f98d7867d0881474f46500f95e67424347d56e173b88a3b9163d5a03"
+    },
+    {
+      "file": "voices/council-open.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I signed the village side-cut without witnesses. Edda missed the inspection, and Darin kept cutting. We can protect drinking water and the wetland. Who gets what’s left?",
+      "voice": "Lily",
+      "speaker": "Mara Venn",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 9.9,
+      "sourceSha256": "fa1c25b7bec4a2f2a0c2cd45de81349722cccb424a5373dafa4c79eb76326f2d",
+      "releaseSha256": "f669a756251d25116fd1c1f6144895f8ef7fa05f5bd681454f006a9d0a9ac62b"
+    },
+    {
+      "file": "voices/council-quarry-choice.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Give the quarry first draw.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 1.765,
+      "sourceSha256": "266aa45975ca849ea0b1423dbac3ddfa91bc33edad0f9645569c0e71e877787c",
+      "releaseSha256": "cb044abdc671c01b914a2b96e41a0de1365ea5f8cbd20c88a38ec5e6df913510"
+    },
+    {
+      "file": "voices/council-quarry.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "My crew can take the first draw and finish the order. That leaves the mill still, and I can’t ask the households to thank us for another week on rations.",
+      "voice": "Bill",
+      "speaker": "Darin Kest",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 10.1,
+      "sourceSha256": "255046553cc1ed832aeb3b393a6875df28169e3a34da7763125debdfc3338e24",
+      "releaseSha256": "4a935d4465f7fe0cbf88859b17732126669286bddb74d575f4fb26c86f7fe5a2"
+    },
+    {
+      "file": "voices/council-rillford-choice.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Give the mill first draw.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 1.486,
+      "sourceSha256": "a666228fbb6086e7eff7cb523cab00c00a618787385689b87620d0b9c351803d",
+      "releaseSha256": "df87e3a5bccf5662bc509e997af665a4c09978e69af23d0dbfcea640f4753469"
+    },
+    {
+      "file": "voices/council-rillford.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The mill gets the first draw. We’ll grind what we can. Darin’s crew will wait for wages, and I’ll put that debt beside the water order.",
+      "voice": "Lily",
+      "speaker": "Mara Venn",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 8.2,
+      "sourceSha256": "78b93df1fa85ec054262997e4b0514bf3a99e0a1c93b839a6f8ed26f28b043cf",
+      "releaseSha256": "a51250e439ac1472cabfe7311ae9479386df9c3a32b26a98e40206ed54c5db8f"
+    },
+    {
+      "file": "voices/council-rotation-choice.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Sign a witnessed day-and-night rotation.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.415,
+      "sourceSha256": "67aa0a10b63111843e0cdc3121b203313e4daf928e65430e1264c8c0535d4d40",
+      "releaseSha256": "4b7bd635a084faa3e08dc81c88290a746a408c067c08c6fd7490913dce9a6bed"
+    },
+    {
+      "file": "voices/council-rotation.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The mill by day, the quarry by night. Two witnesses at each change. Nobody gets a full draw, but each crew can see whose turn comes next.",
+      "voice": "Matilda",
+      "speaker": "Sister Edda Sorn",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 9.2,
+      "sourceSha256": "545c7d38616a3f1a6b43da68fd23a3e93cd13b8320c2ff6befc7ee8bc383aad6",
+      "releaseSha256": "c22d3645c0b0f443baf7c7497ecfcea6974591888e13f038fde3a9fb9f4d9fb4"
+    },
+    {
+      "file": "voices/dry-intake.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The flood left silt across the intake. I put off the spring inspection, and now the millrace is dry. Follow the channel to the sluice and see what gave way.",
+      "voice": "Matilda",
+      "speaker": "Sister Edda Sorn",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 9.4,
+      "sourceSha256": "4654436498ef621eab775f195b84d6a39190ba811e658e6f390af122bc44cdec",
+      "releaseSha256": "4e086c31d99902e1298261298864445dd6ca320add0ac00888c7084ef5c32083"
+    },
+    {
+      "file": "voices/dry-permit.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The seep grew after our last cut. I let the crew work past the date on this permit. Their pay depended on it. Take it to Mara. She knows my mark.",
+      "voice": "Bill",
+      "speaker": "Darin Kest",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 12.5,
+      "sourceSha256": "e88442f9ddb817ee597118ce2d66e710eba2fa684b22a938384ece305aee0985",
+      "releaseSha256": "329431e4763119a97edec32d748b9098f856073f8fc45bfaca4cda09ce7b1fff"
+    },
+    {
+      "file": "voices/dry-sluice-clear.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "That pale split is fresh. The flood broke the support, and the village side-channel draws from what remains. I need to see what Darin’s permit allowed.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 8.7,
+      "sourceSha256": "dc67d610a0233f0043bb5a3c01dc8dd465bc2089b451cee2b7a2b118cb2a5f06",
+      "releaseSha256": "6b9edf235b6be9958c068759b6b355ee19d7281495caa6e40814391c3fe02d14"
+    },
+    {
+      "file": "voices/dry-sluice-marked.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Start at my chalk line. See how white that break is? The support cracked in the flood. The village cut takes more of the flow. Read Darin’s dated permit next.",
+      "voice": "Alice",
+      "speaker": "Ila Rusk",
+      "voiceSettings": {
+        "stability": 0.49,
+        "speed": 0.99,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 10.9,
+      "sourceSha256": "6de53985dcf10457302289183a46046c59baa287571d5b9f2b2495f3dbceb8bc",
+      "releaseSha256": "ee9db2656f05253b37e64e7ac92b38750eb6e7f9b17c4bcd08601af3c3c01fe3"
+    },
+    {
+      "file": "voices/halvar-register.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Halvar kept this crossing before the flood. I’ll hang his ring beside the register, where the ferry hands can put a thumb to those three notches.",
+      "voice": "Matilda",
+      "speaker": "Sister Edda Sorn",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 8.3,
+      "sourceSha256": "ac3d9f5928ea6eed0b6d41ad35851f119f0b9973c23d19f285e729ff1fc624c4",
+      "releaseSha256": "3ae215763f3808c8789886d6795b5a24e8dad0070e2477496640416173288ee5"
+    },
+    {
+      "file": "voices/halvar-ring.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "A bronze oar-ring, caught in the willow roots. Three cuts like the ones on Torren’s tally. I should take it to him, or leave it with Sister Edda.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 9.0,
+      "sourceSha256": "8cfcb27329b45f542afbd8c58c542aed6b9be4194e79dfad73f92a3938156a6a",
+      "releaseSha256": "82ef1c1ae0fc88b12220fafb57019b55f3a81e1fb1094cb6198aa7b42d01fadb"
+    },
+    {
+      "file": "voices/halvar-torren.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "That’s Halvar’s. Three cuts below the rim. He used to knock the hull three times before he pushed off. I do it myself now. I’ll hang this above the rib I fitted. If you pass again, leave it there.",
+      "voice": "George",
+      "speaker": "Torren",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 12.0,
+      "sourceSha256": "337d328a5a8acef203b491f14c6aa7603886f7b8c5fe6945c5ee79bd070cf925",
+      "releaseSha256": "8e33a58515f4d0cb58f62f22f212bcf3d02a0fac98d462cd70e1d9f0c3499005"
+    },
+    {
+      "file": "voices/hill-road-open.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Alder Basin, Rimeward Heights, Saltward Expanse. The water papers have witnesses on each road. I’ll start at Alder’s seep gate and follow the seals.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 9.8,
+      "sourceSha256": "b5b883c159b6ffceff18ab44ffc95899b0bc621110077c61c61514a285d64ac2",
+      "releaseSha256": "c2e7eb9027b3b68ed0462f68121b3b92b1dfb36f26e241b8bddfdc2ecab20d76"
+    },
+    {
+      "file": "voices/mara-reaction-apology-refused.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I won’t turn my back on you because you said you were sorry. Leave.",
+      "voice": "Lily",
+      "speaker": "Mara Venn",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 3.5,
+      "sourceSha256": "5aced5c7f2a8fc8646bdbd692feb7e6820fa5ed34a1a138174ece77d9eee8158",
+      "releaseSha256": "ba9b6c4b68273f62f4d71913903ba2408d6f57562c73c6d64968074be9d34a5b"
+    },
+    {
+      "file": "voices/mara-reaction-assault-witnessed.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I saw what you did to Torren. I’m asking you once to give us room.",
+      "voice": "Lily",
+      "speaker": "Mara Venn",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 3.4,
+      "sourceSha256": "0384759ab63bae60a82d4780be1ae1c3b2314a76308276641d885edd7bbb7e36",
+      "releaseSha256": "18e62dbb24717eab28e30beb69921b07412e30d9de273a1db274ea2fe327928b"
+    },
+    {
+      "file": "voices/mara-reaction-assaulted.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "You attacked me. I don’t want to hear you out. Step away from me.",
+      "voice": "Lily",
+      "speaker": "Mara Venn",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 3.7,
+      "sourceSha256": "560d509e908abe8cad5459956b3331518e2beb06293f090dcd8c33e71a28ae6f",
+      "releaseSha256": "2a676c0cc26b01dddac58f273eadf5f7deebfd26a1157b540109d0f3eb1262ab"
+    },
+    {
+      "file": "voices/mara-reaction-killing-suspected.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I saw you attack Torren. I can’t say what happened after that, but he’s dead now. Leave. I need to speak to his people.",
+      "voice": "Lily",
+      "speaker": "Mara Venn",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 7.4,
+      "sourceSha256": "e57c4a2df5f3210aa89829ac6d5674c76f0b47f6d054d3de921ec5fddb9d3cd1",
+      "releaseSha256": "0003dfbfc0a1239f9a8fee720eb3e9dfa25b28f012208eca5c86f183f4170557"
+    },
+    {
+      "file": "voices/mara-reaction-killing-witnessed.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I saw you kill Torren. His boat’s still tied up. Someone has to tell the people waiting for him. Keep away from me.",
+      "voice": "Lily",
+      "speaker": "Mara Venn",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 7.2,
+      "sourceSha256": "e36830f0045b40736f15a0bb4d83da00266ce2e201602617ad19755e6e08abe1",
+      "releaseSha256": "2a23846dcab8c29896aaf831a6786ddbaf8d21a89be86402a93045b5a5d6d79a"
+    },
+    {
+      "file": "voices/mara-reaction-knockout-witnessed.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I watched Torren hit the ground. I don’t want to find out what you’d do to me. Back away.",
+      "voice": "Lily",
+      "speaker": "Mara Venn",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 5.5,
+      "sourceSha256": "73c0db21809fd1fbdeb57563f166a1d14df047d2ffc846cfe41dd3f60b5efcec",
+      "releaseSha256": "3c1d8877b5c6bf75393268b15d547c6aee5723142719408b6d6c2117b3364f1a"
+    },
+    {
+      "file": "voices/mara-reaction-property-returned-under-threat.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Put it down and back away.",
+      "voice": "Lily",
+      "speaker": "Mara Venn",
+      "voiceSettings": {
+        "stability": 0.52,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 1.579,
+      "sourceSha256": "cb87392b25c38f80a71caa6329770eeea75847c2271d38004df7f574b349b995",
+      "releaseSha256": "efb45ed031ebaa4e11b741c2e7916111637ed7e4a695ed0560eeecb216aa622d"
+    },
+    {
+      "file": "voices/reed-bell-rings.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "There it goes. That’s the bell they’re waiting for. Someone at the waystation needs to put it in the ledger.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 5.7,
+      "sourceSha256": "694fde99fbae5bc4c806cc1ab0cda9bded9ce64d4598c37a70db5155f994be3e",
+      "releaseSha256": "39c004a491c86de3674c14c44082e9cfac0718ece4b89580f151be2abd2682bb"
+    },
+    {
+      "file": "voices/reed-bridge-ready.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The lashings have taken. I’ll cross on foot first. If the bell sounds, the grain carts can follow.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 6.2,
+      "sourceSha256": "f642cf35b876fd76bfbc74b63e298028afcde940c2c4545612370a87fbd445a1",
+      "releaseSha256": "96931adea4fe2e61a72b6891b224905a9b0712802303a2d9b9525f754ea8d8c5"
+    },
+    {
+      "file": "voices/rimeward-cairn.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "He saluted the ember and let his sword fall. My aunt used to talk about that guard like a neighbor. Take the Frost-Plumb. We’ve asked him to stand long enough.",
+      "voice": "Charlotte",
+      "speaker": "Speaker Astrid Greycairn",
+      "voiceSettings": {
+        "stability": 0.56,
+        "speed": 0.94,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 9.2,
+      "sourceSha256": "bc75462c8c85db0cc1dd6c762c60ad0893b37e047bb75bb18bf41326d9a3c99d",
+      "releaseSha256": "2a368fa8d8cae6a29cb0b7b221bbd3f34779141822b58ef7d7050fd624978929"
+    },
+    {
+      "file": "voices/rimeward-hearth-choice.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Reserve the first smelt for the clans and stranded caravans.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 3.3,
+      "sourceSha256": "fb76f8d8a5e7764d32bdc011eef062c312ddd9669ec30a0a718bd54b6559c28c",
+      "releaseSha256": "b313b092c0ae944e477431cfa54d8d086b93b4b885f1a2c1b7b1c66b1bf47558"
+    },
+    {
+      "file": "voices/rimeward-hearth.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Clans and caravans get the first iron. We’ll patch the pass before we sell a bar south. It’ll be a thinner winter, and it’ll be ours to get through.",
+      "voice": "Charlotte",
+      "speaker": "Speaker Astrid Greycairn",
+      "voiceSettings": {
+        "stability": 0.56,
+        "speed": 0.94,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 8.3,
+      "sourceSha256": "64d5e9cafd9d3876e12d7f32a43dcedf537fa3502fdf174adf82deafec740f87",
+      "releaseSha256": "898b47fd05d7b020d070e744e1fc7c600fb6a60decdeb4296e9ebdf59a3a0c07"
+    },
+    {
+      "file": "voices/rimeward-mandate-choice.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Sell the first smelt under a limited Marcher contract.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 3.3,
+      "sourceSha256": "eb2aa6e20e7d581077086ed7c9c91270fee4c73882d92c6611df5d7c4b8c82ea",
+      "releaseSha256": "ec288c863f0ad4f90e1d567d595053272dfd9cad5df6ccb123c06252401c773d"
+    },
+    {
+      "file": "voices/rimeward-mandate.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "One winter’s contract and no claim on the thaw. The Marshal buys iron. Our children get grain. I’ll read him the expiration date myself.",
+      "voice": "Charlotte",
+      "speaker": "Speaker Astrid Greycairn",
+      "voiceSettings": {
+        "stability": 0.56,
+        "speed": 0.94,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 8.4,
+      "sourceSha256": "6a0ce1432eba2c2bab7a1f2a285d8b3c32969be534ec6d54f5b0623f8d0aadb1",
+      "releaseSha256": "6a87b0512c518bd3cd7ef8b3226b2deacf402a3425ee61ef2301aff17ea8cf13"
+    },
+    {
+      "file": "voices/rimeward-smelt.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "All three apprentices are out. One’s already angry about his lost boots. The gallery can draw again. At the spire, Corvin will want to know what we do with the iron.",
+      "voice": "Charlotte",
+      "speaker": "Speaker Astrid Greycairn",
+      "voiceSettings": {
+        "stability": 0.56,
+        "speed": 0.94,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 10.4,
+      "sourceSha256": "d8b9fedcc447825b97bdc5044ab16c4356129511b7d8c294306c518559f3b52b",
+      "releaseSha256": "2a8c69b699dc153dd219036a71c36590e5e9d378021bd91dab8ec99ad712196a"
+    },
+    {
+      "file": "voices/rimeward-spire.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "You lived. I sent you south with the warning and watched the reef take our boat. I broke the Ledger before that. I’ll keep this Vial ready. The choice is yours.",
+      "voice": "Brian",
+      "speaker": "Corvin Dal",
+      "voiceSettings": {
+        "stability": 0.6,
+        "speed": 0.94,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 9.7,
+      "sourceSha256": "ea801ee798837d7715654ee8c63da95f8dae996dfd2698376ea67674e9a69402",
+      "releaseSha256": "7e2bcc4ac2e901a5ad545b7614d3b6453f9569bec290ac30847050f3f2e080fa"
+    },
+    {
+      "file": "voices/rimeward-windrow.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The warden can read my stamp by the fire now. Funny how it got more convincing once his fingers thawed. Astrid’s waiting by the cairn with a hearth ember.",
+      "voice": "Charlie",
+      "speaker": "Joss Merrin",
+      "voiceSettings": {
+        "stability": 0.5,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 9.4,
+      "sourceSha256": "26cffcfbc9f6de9d547c604d90256974aa40b8704d78658d49c9a7a269b9e8c2",
+      "releaseSha256": "d8d844b2c0c415d4d53857816e5615c41a7a280963bd3eb42b2d9f0db449030b"
+    },
+    {
+      "file": "voices/rimeward-witness-choice.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Sign a shared iron, grain, and meltwater charter.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 3.2,
+      "sourceSha256": "271416780abdc2f6e704186825a3162edcc81b24a7d8ff20cd11e5923bef245a",
+      "releaseSha256": "afd182926ca535e819d9cb983e5ba3de9282b475f3adf725c32096c3552dc36f"
+    },
+    {
+      "file": "voices/rimeward-witness.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "A load of iron for a load of grain. The pass stays open, and the thaw stays common. The clans will send a speaker to Vespergate with the signed terms.",
+      "voice": "Charlotte",
+      "speaker": "Speaker Astrid Greycairn",
+      "voiceSettings": {
+        "stability": 0.56,
+        "speed": 0.94,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 9.1,
+      "sourceSha256": "ab6de6a7a86fe740d445da895e63176f1c2c2648146ded8f1be8e60067fb47c7",
+      "releaseSha256": "bb5ef7d101e02282a396cadc9f9c0a0bd630c2bee5741e6dee1098731ab803b3"
+    },
+    {
+      "file": "voices/saltward-clock.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "That tooth was filed with a guild caliper. A knife would have curled the edge. Our troughs have gone dry by appointment. See what the old stone says at Marah.",
+      "voice": "Eric",
+      "speaker": "Channel-Judge Nadir ibn-Qas",
+      "voiceSettings": {
+        "stability": 0.56,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 9.8,
+      "sourceSha256": "9e6ba7588df24b7afd47c4ab790b0a8a9eacd836e8e9cb1f60a7e63b46a97da5",
+      "releaseSha256": "4c4e861a7e81655590f2d3995955e9849e36599eb98d548accae98a973bce90a"
+    },
+    {
+      "file": "voices/saltward-court.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The merchant paid for the missing tooth on the clock. Both sides have heard the evidence. Decide what happens to the water before the troughs empty again.",
+      "voice": "Eric",
+      "speaker": "Channel-Judge Nadir ibn-Qas",
+      "voiceSettings": {
+        "stability": 0.56,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 8.3,
+      "sourceSha256": "e31fa7d77de911cdcca55f1375111e138d0b4177460df97f478a10b59b58a46b",
+      "releaseSha256": "ad01b8446b459a771761ff1ca328d5e4ec5c3e56b5544811f9990a54c9d1d138"
+    },
+    {
+      "file": "voices/saltward-hearth-choice.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Open the private sluices and place them in the commons.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.972,
+      "sourceSha256": "e45e0573161d9ff5ce647818bdbaded4185dd441b0267213b0358af793507be3",
+      "releaseSha256": "45ebba8a4b6ed485891043edceb89a2b56cb0764b504e30c0f16811a52e73d8c"
+    },
+    {
+      "file": "voices/saltward-hearth.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Open the sluices. Herders drink first. Two kilns will bank their fires, and their families will want an answer from us by morning.",
+      "voice": "Eric",
+      "speaker": "Channel-Judge Nadir ibn-Qas",
+      "voiceSettings": {
+        "stability": 0.56,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 6.7,
+      "sourceSha256": "6bf8809b222be818f7f26ac9c58d50219c4c0a2a3f192845118b1ef8da4e1b17",
+      "releaseSha256": "c64f7fabd951bbf7274e6af7ab98f04ee2afc4df1fee36a3b5c18b8bce3f4d7d"
+    },
+    {
+      "file": "voices/saltward-mandate-choice.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Keep the kiln contracts and post public well guards.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.926,
+      "sourceSha256": "7fd1a5963c2d7a154ddbc7e1c7350ef90d392d8c7a0db9741f9549a0573e0f04",
+      "releaseSha256": "5356942d96d11442d32010a7dca8e0a770609252c32c582fabaf32fff4d84d39"
+    },
+    {
+      "file": "voices/saltward-mandate.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The kilns keep their contracts. Public guards get the troughs open by nightfall. I’ll need those same guards to explain the bill to families we just kept waiting.",
+      "voice": "Eric",
+      "speaker": "Channel-Judge Nadir ibn-Qas",
+      "voiceSettings": {
+        "stability": 0.56,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 8.1,
+      "sourceSha256": "222744662f58f580eec74546aede95da988b908a02fd986a19bbdd1a11bd0d32",
+      "releaseSha256": "b854b79821c16b643e3abd496cb2d5b5e695538aba6177e8d52ad942933125a9"
+    },
+    {
+      "file": "voices/saltward-marah.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The old Accord makes the outer wells common. No levy can close them. Take the brass level and the rubbing with you. I want the court to read the stone.",
+      "voice": "Eric",
+      "speaker": "Channel-Judge Nadir ibn-Qas",
+      "voiceSettings": {
+        "stability": 0.56,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 8.5,
+      "sourceSha256": "70c15ac8210a40f23f6e87f562bb7be6febc198baf29fb764a9d8a5b023c5a57",
+      "releaseSha256": "e4298c502b6750ac7731dc6c9012912eeeaea00c625732d73317c0a60b47b58c"
+    },
+    {
+      "file": "voices/saltward-redstep.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Three cups before questions. Refuse a fourth unless you mean to buy the well. The receipt has no charge for the runners’ trough. Somebody stopped filling it.",
+      "voice": "Charlie",
+      "speaker": "Joss Merrin",
+      "voiceSettings": {
+        "stability": 0.5,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 9.5,
+      "sourceSha256": "3f5cb949340098a6cf4a538b840d4dd594c891a23b8b3c0ce3145f34b3a3b726",
+      "releaseSha256": "c11f8e9fbebee158e5e4c9df61261e624cb962d8059b69c77ddce0da8cca36d4"
+    },
+    {
+      "file": "voices/saltward-witness-choice.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Fine the syndicate and restore public water rights.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.786,
+      "sourceSha256": "d7568336c70e137799a2925da0bfd70dbd1f803e88700a530756aa770369bd23",
+      "releaseSha256": "1ff979b507a5fd8bb468525423f7b2698d3166d1e13086f2008ad3531c8cdd3e"
+    },
+    {
+      "file": "voices/saltward-witness.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Return the troughs to the commons and charge the syndicate for the repair. Keep the honest kilns lit. We’ll put the public rights in bronze where everyone can read them.",
+      "voice": "Eric",
+      "speaker": "Channel-Judge Nadir ibn-Qas",
+      "voiceSettings": {
+        "stability": 0.56,
+        "speed": 0.97,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 9.3,
+      "sourceSha256": "cbb594122b25c45a5e4566dffa57a560c52b0fdc258ae981ff6da08aa67c2d9d",
+      "releaseSha256": "d35e2e5228e9b899e89ef4cc2d196683e310d8709f6c425cc20524b5b9447574"
+    },
+    {
+      "file": "voices/torren-reaction-apology-refused.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I heard you. I still want you off the landing.",
+      "voice": "George",
+      "speaker": "Torren",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.694,
+      "sourceSha256": "d2aad7e746279b2ad91cbbe516ff5b699fde142d71a09b23a566f0e395fd4a2a",
+      "releaseSha256": "f10b04600a40fa83d57c0c8f0d88ba8b4e70998fca2161386ac2bf0cd6516375"
+    },
+    {
+      "file": "voices/torren-reaction-assault-witnessed.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I saw you go for Mara. Stay on the road. Don’t take another step toward me.",
+      "voice": "George",
+      "speaker": "Torren",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 4.6,
+      "sourceSha256": "82d7ac3e3bc6f1569e782aab1056e68a446b5ebeed5ba825cc5b628106745dfe",
+      "releaseSha256": "d17efef164109db917e3db9a52ed9c8985cd0214de99b120473390de5dcf2b6d"
+    },
+    {
+      "file": "voices/torren-reaction-assaulted.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "You came at me. I won’t stand close enough to see if you’ll do it again. Leave.",
+      "voice": "George",
+      "speaker": "Torren",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 5.0,
+      "sourceSha256": "11877c9ecf791ca20a72602c41f7e1040d2fccba32f1cbd8f6223c8a11fb8143",
+      "releaseSha256": "cf33f1e1f98e728268909093bc94cbf326df701d842008fc64c34863050174d3"
+    },
+    {
+      "file": "voices/torren-reaction-killing-suspected.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I saw you go for Mara. She’s dead now. I don’t know what happened after I lost sight of you. Stay away from me.",
+      "voice": "George",
+      "speaker": "Torren",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 6.5,
+      "sourceSha256": "86dbb3a7003d5aa0e07a9a28f0650ba831cc0ef5112faafb698478be9aa971eb",
+      "releaseSha256": "79f58f333d4796c09864e8a72746e9f68fb22a5fb46394df7a3f54455c239165"
+    },
+    {
+      "file": "voices/torren-reaction-killing-witnessed.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I saw you kill Mara. I called out to her, and she didn’t answer. Get off my landing.",
+      "voice": "George",
+      "speaker": "Torren",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 5.4,
+      "sourceSha256": "5e52397a0d5a485c5ebf91d6004e38e22d8775a0ff7ea29eaed85d399a046f68",
+      "releaseSha256": "00b2fd6204dde2461cf949014a0fde9339c0c03f955f48636cb924c9ddc7fcd0"
+    },
+    {
+      "file": "voices/torren-reaction-knockout-witnessed.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I saw Mara go down. I thought she wasn’t going to get up again. I don’t want you any nearer.",
+      "voice": "George",
+      "speaker": "Torren",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 5.2,
+      "sourceSha256": "a35e0ec9aa1cd684709eaf6d08d41e31497f702fbdb5edf679a1fb0916dbb87a",
+      "releaseSha256": "61f164c07857096c1d06be685bd8eec332b8046e925e6c0fe9bd134e89730a21"
+    },
+    {
+      "file": "voices/torren-reaction-property-returned-under-threat.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Leave it on the boards.",
+      "voice": "George",
+      "speaker": "Torren",
+      "voiceSettings": {
+        "stability": 0.53,
+        "speed": 0.96,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 1.393,
+      "sourceSha256": "5ec5fd4887c0b99c9dc6a6223dd80d6477f1ea80c5f8c8f54eb8ce48f8395105",
+      "releaseSha256": "98dcc68078aa7fdf15cc8a069b8f99ceb8de9d915aaf3cfd8315e5623439e300"
+    },
+    {
+      "file": "voices/traveler-mara-advice-after.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "What happens to the waiting carts now?",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.043,
+      "sourceSha256": "f6b407d870951b13ad2f8a895fc6b6bec294c37cd826d5e0d50481a898e0cc3d",
+      "releaseSha256": "427e4144fc015ece4e571e59854512ba207b9a163df55cbf33d8488a59b62527"
+    },
+    {
+      "file": "voices/traveler-mara-advice.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "What would get the grain moving?",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 1.625,
+      "sourceSha256": "c8d419f4a39d640e000ea05eb7f008a54a33e34f021274b78e82882c8ea40030",
+      "releaseSha256": "3cf44a99bf1ed016161e22eeddc46be832a97979d5c18badd945717407f907a4"
+    },
+    {
+      "file": "voices/traveler-mara-apologize.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I’m sorry I put you in that position.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.043,
+      "sourceSha256": "d28d3227bd79f8c6a74a5455df0924570812f5469b241ab98b4c74cd1e6b4c71",
+      "releaseSha256": "a0bd2a2c03e71683a9871ae64d7c2fb4d8ecb64c4d0d7c4ee963b824a8a2534a"
+    },
+    {
+      "file": "voices/traveler-mara-backstory.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "How did you become the reeve?",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 1.625,
+      "sourceSha256": "e6af5c8bea763361f28c50b51cc33ea0cf08d33d319e8e28a0517b5596347b3a",
+      "releaseSha256": "4fa0b06db87496191a569d7c32ad6effc4a94d3de59bdedecbbc7c4759fdae9f"
+    },
+    {
+      "file": "voices/traveler-mara-charm.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Set your doubts aside and hear me as a friend.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.647,
+      "sourceSha256": "bd09821c9f28504a563f3389b8446166a0140ca57a506ff0b1d23f713e2f3d48",
+      "releaseSha256": "c50de0dc22348dc5c55e3503fe2b09c653dc0c50e45b2dce4603158a8f6d3a9e"
+    },
+    {
+      "file": "voices/traveler-mara-check.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I keep seeing her finger stop on that name. Who’s she looking for?",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 3.6,
+      "sourceSha256": "6e5ed356e16952b16486032db14c68c3c62d206374d422ff17654d287bbe37b9",
+      "releaseSha256": "a2014f65d1ab64952d1eb548fd4671d56cdc7c1fc22a48b80dfd374fdffdf951"
+    },
+    {
+      "file": "voices/traveler-mara-company.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I’d be glad to share supper, if there’s room.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.183,
+      "sourceSha256": "d731dd86f46cf133d914974364b7b31f24b22d11077e1ea8c1cd5acfab7236fe",
+      "releaseSha256": "bc622b331b9115fabcd9db726e5808c90c2c13e0c1a47e6c519860b22b66adbc"
+    },
+    {
+      "file": "voices/traveler-mara-deceive.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The miller has agreed to cover any damaged grain.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.786,
+      "sourceSha256": "14c36016dac1cc206a9a855473ed88181ea12572c7ab811d795c11d122ed98fb",
+      "releaseSha256": "1be466a3741c225c8801f40ed4ffeb81f4a47742ec778730479fcc16bad484a5"
+    },
+    {
+      "file": "voices/traveler-mara-flirt.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Could I ask you to supper after you close the ledger?",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.647,
+      "sourceSha256": "5b459f87a2f9c4734c1f7bc8fa9f8d650bfa758a4c861f4161a0db3e16bc47c3",
+      "releaseSha256": "fd874017af95058a04113a0373455eba3b9661228d4bd0aec46653e421eec98d"
+    },
+    {
+      "file": "voices/traveler-mara-history.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Whose names are on the ledger?",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 1.95,
+      "sourceSha256": "2c7b8754c0fd146c0e3e885609817ecac873168f8d6ec7dc7bee3c8f2faedbbc",
+      "releaseSha256": "4e8dc4f4a149c41e651771749765cfd6dbc1a6005da3987fefc4b18eabde51b4"
+    },
+    {
+      "file": "voices/traveler-mara-persuade.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Once the bell rings, can you put the lightest cart first?",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.786,
+      "sourceSha256": "5f2c7c5c616ef2c1ae4021497baef3b12b0a0af02b0af75037c91a419b0ebd29",
+      "releaseSha256": "2d5341ac891e893de9c59863a50f16d7d312df8852c03800be9bc607eea5ea3b"
+    },
+    {
+      "file": "voices/traveler-mara-return-property-under-threat.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I’ll set the clasp down. I’ll give you room.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.368,
+      "sourceSha256": "064e8bfa321ec12eeeafb7442d13d57bb47d26f75e2bc4477322aa826da90ec8",
+      "releaseSha256": "454c501c22948b810a3e32593ebbdb4823cb120f325b9a4f0f0303407840694f"
+    },
+    {
+      "file": "voices/traveler-mara-return-property.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I took your ledger clasp. I’m bringing it back.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.554,
+      "sourceSha256": "712113bc42092dfc5f50536a4f5ef1f730d82adc4526db2bcb66ef1f8f4c3d64",
+      "releaseSha256": "650b36233226828d94490ef7897edaf93545ef869f7b678ff92f8b25164b6c28"
+    },
+    {
+      "file": "voices/traveler-torren-advice-after.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "How soon can the carters cross?",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 1.95,
+      "sourceSha256": "3ab9e102a4a2415813ed546722cc81c388b88113f03e310b4614c1c1ddae2543",
+      "releaseSha256": "ea969c62cfde4f1bb053e420fa32249043dea5086e33491556b6140787f9f32e"
+    },
+    {
+      "file": "voices/traveler-torren-advice.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "How can I help reopen the crossing?",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.09,
+      "sourceSha256": "f93857aba38eb37f461d9b7b2ae9fac455bc7445d79508f554fab50f32fc6437",
+      "releaseSha256": "13c3f702ad1d593f9ed7dd3093960bfb37ad261b0e9c56767d7e4653e359fe29"
+    },
+    {
+      "file": "voices/traveler-torren-apologize.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I owe you an apology.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 1.44,
+      "sourceSha256": "a7de176009d2dfda51143003d1519247f2058b4437247ff5afacfe25c1bae577",
+      "releaseSha256": "396d2323606d66ba161bc0399e992965cb83eea23d1d823b0633d882f6292182"
+    },
+    {
+      "file": "voices/traveler-torren-backstory.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Why did you keep the old ferry?",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 1.672,
+      "sourceSha256": "74bdb49815ddd81c5c52ac897e276c99629d432500e4e42375c50f8bb2d31d9f",
+      "releaseSha256": "47db696f3fe9548175f9b094031b333c8e36f0d2ebad9045a4f2f0f51937bae8"
+    },
+    {
+      "file": "voices/traveler-torren-charm.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Steady now. Let me speak as a friend.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.136,
+      "sourceSha256": "9bad6e600e8b0158fdc1226396eb0b3bbcca022c971019b5d5cc8840610666c1",
+      "releaseSha256": "2460acf578cfa106a08b58a5c6baf8b175cdb980d114d1d0f854016ec41fbc3d"
+    },
+    {
+      "file": "voices/traveler-torren-check.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Tell me what you know about the sentinel.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.043,
+      "sourceSha256": "8e255e901464a9491c3a6e660a00be700f8060bbbf88e48b21223ea3fddc9851",
+      "releaseSha256": "f0f0997178c6ee98ed0a96fdc84358e88355e8326976987d9c50c9540c50287a"
+    },
+    {
+      "file": "voices/traveler-torren-company.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Is there room for one more by the landing?",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.322,
+      "sourceSha256": "ff9dd63c2c1b5c5a86acf9916817acd33527c18bccc9908cc7572641df8faca2",
+      "releaseSha256": "4803e87970efdcb0b6c8ac9284849a39d034f62205cb679e043c6c9400925611"
+    },
+    {
+      "file": "voices/traveler-torren-deceive.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Mara said to ferry the first load if the road stays closed.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 3.1,
+      "sourceSha256": "bbe3afc00cc799df9ff5d0b2230eeb626e1160d394db9d10c41b7b663afebc65",
+      "releaseSha256": "8740193a1c6bc0385886031e8faffcadeff6743a96249e5bc81646e62dd22ea6"
+    },
+    {
+      "file": "voices/traveler-torren-flirt.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "When the crossing is quiet, could I buy you a cup of cider?",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 3.4,
+      "sourceSha256": "0cb532df87b9178bdc165b4faaac1cd5b598e66f20c7d5c3f5e3ecc187b4b701",
+      "releaseSha256": "da16146ce932feaa207de366ad1011c3d05321f760b1a08de30f21bec9911b59"
+    },
+    {
+      "file": "voices/traveler-torren-history.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "How long have you tended this crossing?",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.043,
+      "sourceSha256": "28446d35676041b0d6ae5764b04cbf5ce69a8a3375a5daae93c99d7b4ec6774d",
+      "releaseSha256": "7ad26aacd32bba2fd1b6fc973bb3aa54083fb954fde431194dda0845c32a0720"
+    },
+    {
+      "file": "voices/traveler-torren-persuade.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Can you mark the boards the carters should trust?",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.368,
+      "sourceSha256": "66564476041f54a476e802d740bb6a7d8ce2c8bfc316c80577ba83b0f26553cb",
+      "releaseSha256": "5122a78ff8013fe1eb1374fa8f0a9a985ed253c1bf28ef12c5d9378a2e906aff"
+    },
+    {
+      "file": "voices/traveler-torren-return-property-under-threat.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I’ll leave your tally token here and step back.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.415,
+      "sourceSha256": "ee18b634c3cf0f1b5650c9d64f5d2303af9347d51076fd1d8f9686b46483e28c",
+      "releaseSha256": "e6a129acea5073c339f20844ea4d3ce6524a49051df5eec9b613e3d35c5dfe86"
+    },
+    {
+      "file": "voices/traveler-torren-return-property.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "I took your tally token. Here it is.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 2.694,
+      "sourceSha256": "73bb632eb075a67b35137492226d3f040dcb2e55d16f6f0af66b4e1aeb0c9f5e",
+      "releaseSha256": "b3e34a9a30a975287905321f24a7fb94ca47f23adae725964d2ec9613d3d0679"
+    },
+    {
+      "file": "voices/vespergate-assembly.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The five seals have living witnesses again. A vault, five hands, or the spring. Whatever you choose, say whose water it will be tomorrow, where the whole quay can hear.",
+      "voice": "Brian",
+      "speaker": "Corvin Dal",
+      "voiceSettings": {
+        "stability": 0.6,
+        "speed": 0.94,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 9.9,
+      "sourceSha256": "2e7959eac6cc7b940690c049e75fcfbbbc86e45d9d132c1fcfbed3ba8e798d29",
+      "releaseSha256": "91902034429704838729bcf3bf1f77c3eafc3015ef8748f3cf3a96af007a3000"
+    },
+    {
+      "file": "voices/vespergate-iron-charter-choice.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The Iron Charter.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 1.393,
+      "sourceSha256": "8d7ffcd671d4f4ac8597c0b14b7cbaca3ab2f45175d42aa22e8466155bdc4b80",
+      "releaseSha256": "81dfc02f3446c10925ad9feca8d73a53686a1db6daff84e652756a691dc14cc3"
+    },
+    {
+      "file": "voices/vespergate-iron-charter.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "My bridge crews leave at dawn. The High Archive keeps the seals, and my signature goes on every levy. If the roads stay open, remember whose name you can come for.",
+      "voice": "Chris",
+      "speaker": "Marshal Veylan Thorne",
+      "voiceSettings": {
+        "stability": 0.58,
+        "speed": 0.94,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 9.4,
+      "sourceSha256": "94330205e629ce9ce0fe3a2752e9be38254368000e85b9683de4520c1429069f",
+      "releaseSha256": "08ca00ae579c86904ae2ccbf086f55c97ea8be46c5d8f627c46efbd90089cf7e"
+    },
+    {
+      "file": "voices/vespergate-open-ledger-choice.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The Open Ledger.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 1.393,
+      "sourceSha256": "796a78d645bf9cecbd91e20cee81bd5ebfd2b96727e080433e89b82063d3448e",
+      "releaseSha256": "cf1c961732e3113ad2f183bb64071b9a93973f31538bfa91386e8287215b9f31"
+    },
+    {
+      "file": "voices/vespergate-open-ledger.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Five witnesses take the seals home. We’ll argue over every bridge timber now. Good. I’d rather hear people arguing on the quay than waiting for an order upstream.",
+      "voice": "Laura",
+      "speaker": "Captain Maren Holt",
+      "voiceSettings": {
+        "stability": 0.55,
+        "speed": 0.95,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 9.7,
+      "sourceSha256": "646ca156487477ef060b4b15a9b4869f8f22b03c28b3538efdf3549fddb86a2c",
+      "releaseSha256": "be8cceefe1d63f8bd28802a64d474fc8fa828cc3530da5872cd1009e8c019547"
+    },
+    {
+      "file": "voices/vespergate-still-water-choice.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The Still Water.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 1.207,
+      "sourceSha256": "fa2bc3d922840313079f7a6c50144138c669a111c3bfad8384e9edd1a5feb1c9",
+      "releaseSha256": "476bc01765f6486fff427f2af3f2b3d033c33b0a2d787a922a9752e316768dd0"
+    },
+    {
+      "file": "voices/vespergate-still-water.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Listen. The last bell’s gone quiet under the water. No dead hand can move the gates now. At first light the neighbors still have to agree who takes the first bucket.",
+      "voice": "Brian",
+      "speaker": "Corvin Dal",
+      "voiceSettings": {
+        "stability": 0.6,
+        "speed": 0.94,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 10.0,
+      "sourceSha256": "6ee9d02548fb3298d01c258c9ae451cfe5fc9393b121e35f8830ace69507253c",
+      "releaseSha256": "dc0183e9926c197f9ca8aa423e7e41506ffd3c38a99c458c502d38bc9639bba1"
+    },
+    {
+      "file": "voices/waystation-dispatch.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The runner got the dispatch. I’ve entered the crossing report, but the millrace here is dry. The road ledger says to find Sister Edda at the spring intake.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 8.6,
+      "sourceSha256": "5ee7b9d99392c9fa8e4eafc61c24765a86e3d2f2e68b60b63a0a57283ad48d8c",
+      "releaseSha256": "d4f54bbb5ac8b40ef6991405edf96a4ad8e756d9725ae663c9443872981f6b86"
+    },
+    {
+      "file": "voices/waystation-report.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The bridge is in the road ledger. Now there’s a dry millrace and a warning bell to account for. Sister Edda is checking the spring intake.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 7.6,
+      "sourceSha256": "293f5c43ff40d0482c2e08c4d4b7b663d13db4c973a41e4967864007f414f015",
+      "releaseSha256": "2973c5cb2efd657222d7e6a29c5e023181f62c0b3418a1b16180bf62e5beb60e"
+    },
+    {
+      "file": "voices/westbank-dispatch-find.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The wax held. This is the runner’s dispatch for Rillford waystation. I’ll hang it on the Westbank notice board where they can find it.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 7.2,
+      "sourceSha256": "52126f6e2e95a584ca4063d6eb07d30015f5536763c673c939b4afc18283082c",
+      "releaseSha256": "2c95a44c241fc00cc6095da9ba429880fd1a6c3f183d49b1353c0a5cd1007872"
+    },
+    {
+      "file": "voices/westbank-dispatch-return.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The dispatch can stay dry here until the runner comes. Rillford waystation is still legible on the seal. There’s a spare stone chock in the reward bin.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 8.3,
+      "sourceSha256": "e55d88f2f1d516d5f5c6fa58b893df38df9672fda8bc677e12868bb405d8110c",
+      "releaseSha256": "3b89c40069d026602a5495f24fd7ea0b6c4ed8bd9d739c6241103a99cbf83251"
+    },
+    {
+      "file": "voices/westbank-light.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The post holds, and the landing light is back. The cover kept two bundles of rushes dry. They’ll do for lashing a new span.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 7.8,
+      "sourceSha256": "7ef38b3d039fe03843af8f93eadaf46b114d59ea2e182102de18a2d6ad054934",
+      "releaseSha256": "b58bcd282514fda77a22d9617f9a19bc627130f3aca832047ea779a21093338b"
+    },
+    {
+      "file": "voices/westbank-notice.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "Mara’s notice says three grain carts are stranded. Torren knows where to find sound timber. Mend the crossing, then ring the far-bank bell when the road is safe.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 9.2,
+      "sourceSha256": "118a82385fe0577dbff11d86f476891b06eeb621cee1fdd89a0d7afe909c3031",
+      "releaseSha256": "dab7966b822f03b8431780eb5ff4276bf7f4505fdf020cb9f267ea50d139a555"
+    },
+    {
+      "file": "voices/westbank-wagon.m4a",
+      "kind": "dialogue",
+      "model": "eleven_multilingual_v2",
+      "text": "The wheel’s free of the rut. The carters can pull it clear now. They gave me a spare rope. I can take it straight to the crossing.",
+      "voice": "Liam",
+      "speaker": "Traveler",
+      "voiceSettings": {
+        "stability": 0.54,
+        "speed": 0.98,
+        "similarity_boost": 0.72,
+        "style": 0.12,
+        "use_speaker_boost": true
+      },
+      "durationSeconds": 6.3,
+      "sourceSha256": "e5816e5243bfb8a1c31d6e2bd682a4c52d54f35b0b25bf0d57a167c75d2b7cfd",
+      "releaseSha256": "a8113bc737fa57ab646ad11eba0ffd4f595e8d326009767b944a0e2e83235d2e"
+    }
+  ],
+  "additionalSession": {
+    "date": "2026-12-05",
+    "purpose": "Neon Narrative campaign, Traveler choices and reactive resident dialogue",
+    "conditioning": "Mono AAC at 24 kHz; high-pass filtering and loudness normalization with −3 dBTP ceiling."
+  }
+}
