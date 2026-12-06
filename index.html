@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <style>:root{--ink:#2a3735;--paper:#f2e8d1;--gold:#e6c792;--danger:#bd725a;--pine:#416b61;--linen:#e2d6b8}</style>
+    <meta name="tervain-source-revision" content="58f959cee7ee24aeda1b96ac71a70642e6b097f4">
 
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -11,9 +12,9 @@
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232a3735'/%3E%3Cpath d='m9 24 8-18 2 1-7 18m4-8 7-5-6 8' fill='%23e6c792'/%3E%3C/svg%3E"
     />
-    <script type="module" crossorigin src="./assets/index-preview-168c9d883aa9.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/three-CQRwsYSz.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-CIdK78m2.css">
+    <script type="module" crossorigin src="./assets/index-Cgbnz8xt.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-Dm96hOtY.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-CFclWW7q.css">
   </head>
   <body>
     <canvas
@@ -39,7 +40,7 @@
         </button>
       </section>
       <footer>
-        <span>TERVAIN &nbsp; 0.3.27</span
+        <span>TERVAIN &nbsp; 0.3.29</span
         ><a href="credits.html" target="_blank" rel="noopener">Credits</a>
       </footer>
     </div>
@@ -187,13 +188,15 @@
         <img class="action-icon" src="./icons/enter.png" alt="" aria-hidden="true" />
         Return to the Vale
       </button>
-      <button class="text" id="short-rest" hidden data-action-tone="recovery">
+      <button class="text" id="short-rest" aria-labelledby="short-rest-label" aria-describedby="short-rest-detail" hidden data-action-tone="recovery">
         <img class="action-icon" src="./icons/camp.png" alt="" aria-hidden="true" />
-        Take a short rest
+        <span id="short-rest-label">Take a short rest</span>
+        <span class="rest-detail" id="short-rest-detail"></span>
       </button>
-      <button class="text" id="long-rest" hidden data-action-tone="recovery">
+      <button class="text" id="long-rest" aria-labelledby="long-rest-label" aria-describedby="long-rest-detail" hidden data-action-tone="recovery">
         <img class="action-icon" src="./icons/camp.png" alt="" aria-hidden="true" />
-        Take a long rest
+        <span id="long-rest-label">Take a long rest</span>
+        <span class="rest-detail" id="long-rest-detail"></span>
       </button>
       <button class="text" id="to-title" data-action-tone="record">
         <img class="action-icon" src="./icons/exit.png" alt="" aria-hidden="true" />
