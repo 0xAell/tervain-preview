@@ -2,17 +2,17 @@
 <html lang="en">
 <head>
   <style>:root{--ink:#2a3735;--paper:#f2e8d1;--gold:#e6c792;--danger:#bd725a;--pine:#416b61;--linen:#e2d6b8}</style>
-  <meta name="tervain-source-revision" content="d466f00ce1ea769b320de60fcc2359bd1635534b">
+  <meta name="tervain-source-revision" content="fe5aadb5622aacb61073ecd487b056c384d43ca6">
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#182925">
   <title>Tervain 0.4 · The Long Road</title>
   <link rel="icon" href="./icons/camp.png">
-  <script type="module" crossorigin src="./assets/wilderness-BxEiktZ-.js"></script>
+  <script type="module" crossorigin src="./assets/wilderness-uBBoUrjE.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/three-DVrsiJnR.js">
   <link rel="modulepreload" crossorigin href="./assets/check-result-BsI7SCiB.js">
-  <link rel="stylesheet" crossorigin href="./assets/wilderness-B5nsq8I5.css">
+  <link rel="stylesheet" crossorigin href="./assets/wilderness-Chm05LXb.css">
 </head>
 <body>
   <canvas id="world" tabindex="0" aria-label="Wilderness. Use WASD to walk or click a hex to travel."></canvas>
@@ -34,7 +34,7 @@
     <section id="map-card" class="map" aria-label="Trail map">
       <header><b id="map-title">Nearby</b><span id="hex"></span></header>
       <canvas id="atlas" aria-label="Trail map with your route and caravan"></canvas>
-      <footer id="map-legend"><span><i class="map-player"></i>You</span><span><i class="map-caravan"></i>Caravan</span><button id="map-caravan-route" type="button">Find caravan</button></footer>
+      <footer id="map-legend"><span><i class="map-player"></i>You</span><span><i class="map-caravan"></i>Caravan</span><button id="map-extent" type="button" hidden>Whole river</button><button id="map-caravan-route" type="button">Find caravan</button></footer>
     </section>
     <aside id="drawer" class="drawer" hidden aria-labelledby="drawer-title">
       <header><h2 id="drawer-title"></h2><button id="drawer-close" aria-label="Close panel" title="Close (Escape)">×</button></header>
@@ -43,7 +43,7 @@
         <div id="pack-items" class="items"></div>
         <div class="section-top cargo"><h3>Caravan cargo</h3><span id="cargo-use"></span></div>
         <p id="cargo-note" class="hint"></p>
-        <div id="cargo-items" class="items"></div>
+        <div id="cargo-items" class="items"></div><div id="contract-cargo" class="contract-cargo" hidden></div>
       </div>
       <div id="build-view" hidden>
         <div id="recipes" class="recipes"></div>
