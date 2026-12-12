@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Saltwind · Cinder Quay</title>
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <meta charset="utf-8" />
+    <meta name="theme-color" content="#183938" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52'%3E%3Ccircle cx='26' cy='26' r='25' fill='%23193332'/%3E%3Cpath fill='%23fbd18b' d='M24 6v25H9zm3 5v20h14zM8 34h36l-8 7H15z'/%3E%3C/svg%3E"
+    />
+    <script type="module" crossorigin src="./assets/index-TKK_9t5W.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-teI5fUKN.css">
+  </head>
+  <body style="background: #163436; margin: 0">
+    <canvas id="world" aria-label="Cinder Quay. Select an object to walk to it." tabindex="0"></canvas>
+    <main id="interface">
+      <div id="hud">
+        <div id="top">
+          <div id="health"></div>
+          <button id="lead" data-act="follow"></button>
+        </div>
+        <div id="compass">
+          <button id="mini" aria-label="Open chart" data-act="chart">
+            <canvas width="300" height="300" id="radar"></canvas></button
+          ><span id="when"></span>
+        </div>
+        <div id="target"></div>
+        <button id="prompt"></button>
+        <nav id="nav"></nav>
+        <div id="miniops"></div>
+        <div id="stick"><div></div></div>
+        <div id="battle"></div>
+      </div>
+      <div id="panels" hidden></div>
+      <div id="toast" role="status"></div>
+      <div id="loot" aria-live="polite"></div>
+    </main>
+    <div
+      id="boot"
+      style="
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-content: center;
+        text-align: center;
+        color: #ffedc6;
+        background: radial-gradient(ellipse at 45% 35%, #295453, #112e32);
+        font: clamp(40px, 6vw, 86px) Georgia;
+      "
+    >
+      <span>Saltwind</span>
+      <div style="margin-top: 14px; opacity: 0.85; letter-spacing: 0.16em; font: 14px system-ui" id="load">
+        Charting the coast…
+      </div>
+    </div>
+  </body>
+</html>
