@@ -1,0 +1,135 @@
+Tervain
+Copyright 2026 the Tervain project.
+
+The unmodified PolyForm Noncommercial 1.0.0 text in LICENSE is offered only for eligible original Tervain software code as defined in LICENSE-SCOPE.md. It is not a repository-wide or content license. Existing contributor rights, file headers, third-party licenses, and asset-specific permissions remain unchanged.
+
+This product includes material from the Warpkeep project (https://github.com/ael-dev3/Warpkeep):
+
+1. Software techniques. The following files identify adaptations or rewritten ports
+   of Warpkeep software at revision 786c0b2be6f2d2e7eb2de02ef3b6826c8907fc32:
+   src/presentation/environment.ts, src/presentation/vegetation.ts,
+   and src/presentation/ground/tileStream.ts. Their headers name the original
+   source paths and describe Tervain's changes. The applicable license is
+   Apache-2.0 (https://www.apache.org/licenses/LICENSE-2.0); its complete,
+   unmodified text is in public/third-party-notices.txt and the production build.
+
+   Applicable upstream attribution retained from that revision's NOTICE:
+
+   Warpkeep
+   Copyright 2026 Warpkeep contributors
+
+   Warpkeep includes third-party dependencies and externally governed assets under
+   their own terms. See package manifests, lockfiles, ASSETS-LICENSE.md, and the
+   dated provenance records for applicable notices and exceptions.
+
+2. Runtime 3D models. The files under assets/warpkeep/ are byte-exact copies of runtime
+   GLB files from Warpkeep at revision 786c0b2be6f2d2e7eb2de02ef3b6826c8907fc32, with their
+   provenance in Warpkeep-Assets (https://github.com/ael-dev3/Warpkeep-Assets). They are used
+   with the project owner's authorisation and are NOT offered under an open-content licence.
+   They are archived and are not built into the published original-game site.
+   See docs/engineering/asset-inventory.md and assets/warpkeep/manifest.json.
+
+3. Model-specific permissions. The 3D asset inventory and source records are
+   indexed in docs/engineering/model-licenses.md and public/model-licenses.json.
+   The production build includes public/model-licenses.html, linked from About.
+   These records distinguish Creative Commons grants, owner-specific project
+   use, service terms and unresolved provenance. Existing CC permissions are
+   not restricted by the PolyForm license on eligible original software code.
+   The residents' rig files (public/models/npcs/rigs/) and motion library
+   (public/models/npcs/motion/) were generated with the Meshy API (automatic
+   rigging, animation library and text to motion) and are recorded in the
+   resident manifest, motion/clips.json and the model ledger (rigs under
+   generatedRigs). The furniture (public/models/furniture/) was generated
+   with Meshy's text to 3D and is recorded in its manifest and the model
+   ledger. The wanderer's body (public/models/hero/) was generated with
+   Meshy's multi-image to 3D (meshy-7.1) from renders of the previous
+   wanderer and is recorded in the hero record and the model ledger. The
+   rigs, the motion library, the furniture and the wanderer's body were
+   generated for Tervain through its own Meshy account under Meshy Pro, a
+   paid plan, with every task id recorded; they follow Meshy's paid-plan
+   Customer Output terms (terms of use, Last Updated 19 September 2026,
+   section 3.2; see https://www.meshy.ai/terms-of-use). Of the 54 supplied
+   Meshy source models, 52 (residents, animals, trees, the rock pile and
+   the ancient guardian) are classified as Meshy Community downloads made
+   by other creators, on the owner's recollection of 9 October 2026, not
+   individually verified (creator not recorded, listing not recorded). The
+   two earlier wanderer sources stay unresolved: their records point to
+   generation for the project. Under section 3.3 of those terms, a
+   Community 3D model is CC0 1.0 and needs no attribution; Tervain thanks
+   the Meshy Community creators and will credit each by name as it is
+   identified. Other Community content, such as an uploaded image, is
+   CC BY-NC 4.0: attribution required, NO COMMERCIAL USE. No asset is
+   recorded under CC BY-NC 4.0. Commercial clearance is unsettled for the
+   models until the Community classifications are verified and the
+   unresolved sources are confirmed.
+   This notice grants no rights beyond those terms and does not establish
+   the separate rights of the animated hero's Mixamo-named skeleton and
+   animation content, which remain unresolved, or any reference-component
+   rights.
+
+Warpkeep names, logos and the Hegemony identity are not licensed by this notice.
+
+Bellwether Vale uses PixelLab for its isometric art, animations, interface
+artwork and typeface. See assets/pixellab/provenance.json and the PixelLab
+Terms of Service (https://www.pixellab.ai/termsofservice).
+
+The coastal village fixtures, residents, woodland trees, trail landmarks and
+four field-item icons in public/valley were made for Tervain with OpenAI image
+generation and edited at game resolution. See docs/production/valley-art.md.
+
+The current game uses ElevenLabs (elevenlabs.io) for prerecorded dialogue,
+narration, ambience and effects. Its title, river and hearth music was created
+with Eleven Music. The Vale production ledger is docs/engineering/spoken-vale.json.
+LICENSE-SCOPE.md details commercial-use conditions for each provider and media type.
+
+The Ford at First Light and its regional arrangements are original code-composed
+music. The project also synthesizes sounds in code, as documented in
+docs/engineering/ford-audio.md and docs/engineering/tervain-audio.json.
+
+Historical audio credits for the archived prototype follow. Its effects, ambience, score, songs and voices were made with
+ElevenLabs (https://elevenlabs.io) from original descriptions, lyrics and lines.
+Published world/voice sources record paid-generation provenance and replace earlier free-plan
+outputs. Effects and speech follow the applicable general service terms; Eleven
+Music additionally excludes Studio Games on self-serve plans and prohibits licensing
+output as a music library. This unmonetized prototype does not establish commercial
+or Steam clearance. No open-content license or sublicensing grant is made here.
+Original code-composed music and sounds have independent Tervain provenance.
+See docs/engineering/world-audio.md, world-audio-assets.json and voice-assets.json
+in that directory for source records and hashes. Animal calls have their own
+animal-audio-assets.json record: Sound Effects v2, paid Creator generation on
+6 October 2026, with source/derivative fingerprints. The six imported hunting
+effects retain separate records in hunting-sounds-archive.json; their generation-time
+subscription evidence is pending and commercial clearance is not established.
+Seventeen water sounds (Sound Effects v2, 6 October 2026) are recorded in
+world-audio-assets.json without generation-time subscription evidence; their
+commercial clearance is not established. See public/world-audio-licenses.html
+for the built-site disclosure. The project code license does not override asset terms.
+
+This product uses Three.js, including its unmodified Reflector addon, under the MIT
+License (copyright 2010-2026 three.js authors). The full copyright and permission
+notice is retained in public/third-party-notices.txt and copied into the site build.
+
+This product uses the official @dimforge/rapier3d-compat 0.21.0 physics engine
+(https://github.com/dimforge/rapier), licensed under Apache-2.0. Its complete
+unmodified licence is retained in public/third-party-notices.txt above the Three.js
+MIT notice. Tervain's integration does not include Valve game code or assets.
+
+The archived recording of Rowan Vale’s hunter greeting was generated offline with ElevenLabs eleven_v4 on
+6 October 2026 under a generation-time verified paid Creator plan, using an
+existing original text-designed voice. Its source, processing and packaged
+hashes are recorded in docs/engineering/voice-assets.json. The recording
+remains outside the eligible software-code license and is not offered as CC.
+
+The narration of the "presentable" teaser (docs/media/teaser) was generated with
+ElevenLabs eleven_v4 on 7 October 2026 under a generation-time verified paid
+Creator plan, using the premade voice George, from original lines. Its takes,
+transcripts and hashes are recorded in tools/teaser/voice/takes.json. The
+recordings remain outside the eligible software-code license and are not offered
+as CC. The teaser also shows two screenshots of public Reddit comments
+(tools/teaser/reddit/), credited by their author's username in the narration;
+they are third-party content, not Tervain's, and no license to them is granted.
+
+Hollowmere foundation (v0.2/)
+Copyright 2026 Hollowmere contributors.
+Tervain 0.2 includes software developed for Hollowmere. See v0.2/LICENSE,
+v0.2/NOTICE and v0.2/CREDITS.md for the source terms and media credits.
